@@ -3,6 +3,7 @@ import cases from './cases.json';
 import { below, coins, dice, divide, ODDS, part, STALKS, stalks, type Line, type Roll } from '../src/core/ask';
 import { link, read, unlink } from '../src/core/reading';
 import words from '../src/core/words.json';
+import { loadLegge, parse as parseLegge } from '../src/core/legge';
 import { load, opening } from '../src/core/long';
 
 /** Every way the stalks can part, followed to the end, with how likely each is. */
@@ -108,4 +109,29 @@ describe('the longer readings', () => {
       expect(rest.length).toBeGreaterThan(80);
     }
   });
+});
+
+describe('the translation of 1882', () => {
+  it('has every figure, and says of each line whether it is broken as the figure does', async () => {
+    const all = await loadLegge();
+    expect(all).toHaveLength(64);
+    const nth = ['first', 'second', 'third', 'fourth', 'fifth', '(?:sixth|topmost)'];
+    all.forEach((f, k) => {
+      const lines = words.figures[k]!.lines;
+      expect(f.lines).toHaveLength(k < 2 ? 7 : 6);
+      for (let i = 0; i < 6; i++) {
+        const said = new RegExp(`${nth[i]}(?: \\(or \\w+\\))? line, (un)?divided`, 'i').exec(f.lines[i]!);
+        expect(said, `figure ${k + 1}, line ${i + 1}`).not.toBeNull();
+        expect(!!said![1], `figure ${k + 1}, line ${i + 1}`).toBe(lines[i] === '1');
+      }
+    });
+  });
+  it('closes every bracket and quotation it opens', async () => {
+    for (const f of await loadLegge()) for (const t of [f.whole, ...f.lines]) {
+      const deep = [...t].reduce((d, c) => { const n = d + (c === '(' ? 1 : c === ')' ? -1 : 0); expect(n, t).toBeGreaterThanOrEqual(0); return n; }, 0);
+      expect(deep, t).toBe(0);
+      expect((t.match(/‘/g) ?? []).length, t).toBeLessThanOrEqual((t.match(/’/g) ?? []).length);
+    }
+  });
+  it('is refused if a line is missing', () => { expect(() => parseLegge('# 1 Khien\nwords\n1 one\n2 two')).toThrow(); });
 });

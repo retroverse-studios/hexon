@@ -6,7 +6,7 @@ It grew out of [HEXON for the Atari 2600](https://hexon-2600.retroverse.studio/)
 
 **[Sit down at the table](https://hexon.retroverse.studio/)**
 
-**Status, 2026-12-26:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Every figure and every changing line has a longer reading, in warm, funny or serious words. Legge's own words and saved readings come next.
+**Status, 2026-12-27:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Every figure and every changing line has a longer reading, in warm, funny or serious words. James Legge's translation of 1882 opens under each one. Saved readings come next.
 
 ![The 64 landscapes, in the look of ink and wash with one red](art/ink.jpg)
 
@@ -40,7 +40,9 @@ pnpm build
 
 ## Where the words come from
 
-The readings are our own and they are not a translation. The long ones are in [`words/`](words/), one file for each voice, and the short ones are the cartridge's. The serious ones were compared with James Legge's English translation, *The Yî King*, volume 16 of *The Sacred Books of the East*, Oxford, 1882. It is out of copyright, and you can [read it at the Internet Archive](https://archive.org/details/sacredbooksofchi16conf).
+The readings are our own and they are not a translation. The long ones are in [`words/`](words/), one file for each voice, and the short ones are the cartridge's. The serious ones were compared with James Legge's English translation, *The Yî King*, volume 16 of *The Sacred Books of the East*, Oxford, 1882. It is out of copyright, and you can [read it at the Internet Archive](https://archive.org/details/iching00jame).
+
+His words for the 64 figures and their lines are in [`words/legge.txt`](words/legge.txt), without his notes. The Archive's scan has mistakes in it, so the text was cleaned up and compared with the scan word by word, and the places in doubt were settled from pictures of the pages. His alphabet had some special letters. Here his old-style *3* is a Z, and his italics are plain.
 
 ## Earlier work
 

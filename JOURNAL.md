@@ -17,3 +17,13 @@
 **Room to say more.** The cartridge's readings are two rows on a television, and under a big painting they looked lonely. Michael said the short lines were for the Atari. So this page has its own: 1,536 passages, about 47,000 words, for each figure, what it turns into, and each of its six lines, in three voices.
 
 **Half of one voice thrown away.** The first draft of the serious lines for figures 33 to 64 came out too close to the wording of a well-known modern translation, which is still in copyright. They were dropped and written again with Legge's text of 1882 open beside them. The second try was too playful, so it became the funny voice, and the serious lines were written a third time.
+
+## 2026-12-27: Legge
+
+**His own words.** Each reading has a part that opens, with James Legge's translation of 1882. The lines that are changing are marked.
+
+**Cleaning the scan.** The copy Michael found is the Internet Archive's, read by a machine. It is good on plain English and hopeless on names: *Khû* came out as "A410" and *Khien* as "Aten". Legge's notes run along the foot of every page, so a figure is often cut in half by them. The text was written out clean and compared with the scan word by word. Out of about 14,600 words, 54 places differed. One was a comma that Legge never wrote. The rest were the machine's. A plate near the front of the book has all 64 names with their marks, which settled those.
+
+**A check we did not expect.** Legge says of every line whether it is divided. All 384 agree with HEXON's figures.
+
+**Privacy.** Michael asked for it to be said clearly: a reading is private, unless you share it. The page now says why.

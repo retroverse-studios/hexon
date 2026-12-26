@@ -4,6 +4,7 @@ import { load, opening, type Long } from '../core/long';
 import { link, read, unlink, type Figure, type Voice } from '../core/reading';
 import { Bars } from './Bars';
 import { Coins } from './Coins';
+import { Old } from './Old';
 import { Own } from './Own';
 import { Stalks } from './Stalks';
 
@@ -67,7 +68,7 @@ export function App() {
       </main>
       <footer>
         <p>It is for fun. The coins and the stalks are fair, and there is no scientific evidence that they tell you anything. Nothing here predicts anything.</p>
-        <p>The I Ching is a very old Chinese book, and people still use it. The words here are our own. The serious ones were checked against James Legge’s translation of 1882, line by line. <a href={CODE + '#earlier-work'}>Other people’s programs came first</a>.</p>
+        <p>The I Ching is a very old Chinese book, and people still use it. The words here are our own. The serious ones were checked against James Legge’s translation of 1882, line by line, and his own words open under each reading. <a href={CODE + '#earlier-work'}>Other people’s programs came first</a>.</p>
         <p>HEXON is made by <a href="https://2600.retroverse.studio/">RetroVerse Studios</a> with the help of generative AI models, the paintings included. <a href={CODE + '/blob/main/AI-USE.md'}>How AI was used</a>.</p>
       </footer>
     </>
@@ -151,6 +152,7 @@ function Reading({ head, lines, voice, setVoice, question, again }: {
         </section>
       ) : <p className="moving">No line is changing. This figure is the whole answer.</p>)}
       {turned && <p><button className="plain" onClick={() => turn(false)}>Back to the first figure</button></p>}
+      <Old key={f.number} number={f.number} changing={turned ? [] : changing} />
       <div className="after">
         <label>The words <select value={voice} onChange={(e) => setVoice(e.target.value as Voice)}><option>warm</option><option>funny</option><option>serious</option></select></label>
         <button className="plain" onClick={copy}>Copy a link to this</button>
