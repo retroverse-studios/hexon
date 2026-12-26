@@ -157,7 +157,7 @@ function Reading({ head, lines, voice, setVoice, question, again }: {
         <button className="plain" onClick={again}>Ask something else</button>
         <span role="status">{copied}</span>
       </div>
-      <p className="small">The link holds your six lines and the choice of words. Your question is not in it.</p>
+      <p className="small">Private, unless you share it. The link holds your six lines and the choice of words, in a part that a browser does not send to any server. Your question is not in it.</p>
     </article>
   );
 }
