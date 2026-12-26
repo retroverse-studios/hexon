@@ -4,9 +4,11 @@ An I Ching table for the browser. Think of a question, throw three coins or part
 
 It grew out of [HEXON for the Atari 2600](https://hexon-2600.retroverse.studio/), which you can play now, and it is a sibling of [NUMERON](https://numeron.retroverse.studio/), [ASTRON](https://astron.retroverse.studio/) and [ARCANON](https://arcanon.retroverse.studio/).
 
-**Status, 2026-12-26:** just begun. The coins, the stalks and the readings work and are tested, and there is no page to use them on yet. Two scenes have been painted in three looks, to choose one from.
+**[Sit down at the table](https://hexon.retroverse.studio/)**
 
-![Fire over a lake and thunder under a mountain, each in ink, as a coloured woodblock and in storybook paint](art/trials/looks.jpg)
+**Status, 2026-12-26:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Longer readings, Legge's own words and saved readings come next.
+
+![The 64 landscapes, in the look of ink and wash with one red](art/ink.jpg)
 
 [`BRIEF.md`](BRIEF.md) says what is planned and [`JOURNAL.md`](JOURNAL.md) tells how it goes.
 
@@ -29,10 +31,12 @@ You need [Node](https://nodejs.org/) 20 or later and [pnpm](https://pnpm.io/).
 
 ```sh
 pnpm install
+pnpm dev        # then open the address it prints
 pnpm test
+pnpm build
 ```
 
-`src/core/` holds the rules, with nothing of the screen in them. `tools/words.py` brings the words over from the cartridge's own files, if `hexon-2600` is in the folder beside this one. `tools/paint.py` holds what each landscape shows.
+`src/core/` holds the rules, with nothing of the screen in them, and `src/ui/` is the table. `tools/words.py` brings the words over from the cartridge's own files, if `hexon-2600` is in the folder beside this one. `tools/paint.py` holds what each landscape shows, `art/picked.json` says which painting was chosen, and `tools/pack.py` trims them for the page. The three looks on trial are in [`art/trials/`](art/trials/looks.jpg).
 
 ## Where the words come from
 

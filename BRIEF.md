@@ -28,9 +28,9 @@ A quiet table in a browser, on a computer or a phone. You think of a question, c
 ## Order
 
 1. The rules: coins, stalks, readings, links. **Built.**
-2. The look. Three are on trial in `art/trials/looks.jpg`. *Open:* which one.
-3. The table, with the coins first and then the stalks.
-4. The 64 paintings.
+2. The look. Three were on trial in `art/trials/looks.jpg`, and Michael chose ink. **Done.**
+3. The table: coins, stalks and your own throws. **Built.**
+4. The 64 paintings. **Done.**
 5. The longer readings, and Legge's text.
 6. The front page, saved readings and printing.
 

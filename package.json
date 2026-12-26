@@ -20,6 +20,7 @@
     "words": "python3 tools/words.py"
   },
   "dependencies": {
+    "@fontsource/alegreya": "^6.0.0",
     "@fontsource/alegreya-sans": "^5.3.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

@@ -7,3 +7,9 @@
 **Two ways to ask.** The coins are easy. The stalks were the interesting part: 49 of them, parted and counted off in fours, eighteen times over. An earlier web version by Lim Jiechao lets you click the gap where they part, and that is too good an idea not to use. But if you choose the exact stalk, you can choose the answer. So the hand lands within two stalks of where you point. A test follows every way it can go, and the old odds come out exactly.
 
 **Three looks.** Two scenes, fire over a lake and thunder under a mountain, were painted in ink, as a woodblock print and in storybook paint. The prompt said no seal and no signature. The ink mountain has a faint red one at its left edge anyway.
+
+**Ink.** Michael chose it, and all 64 were painted the same evening. The first five came out with red seals and columns of made-up Chinese writing in the corner, although the prompt said no seal. "Rice paper" was what brought them. With "plain cream watercolour paper", and no mention of seals at all, they stopped.
+
+**What went wrong after that.** The one red in the palette went into the water, and Joy became a lake of blood. Thunder grew roots like a tree. A tiger had a tail at each end. Fourteen were painted again. The sagging beam was the last to give in. It was to be a bridge that sags, and four times out of four the bridge arched upward, so now it is an old house with a tired roof.
+
+**The table.** While the paint dried, the page was built: three coins to shake, a bundle of stalks to part, and a painting that melts into the next when the lines change.
