@@ -1,0 +1,57 @@
+# HEXON
+
+An I Ching table for the browser. Think of a question, throw three coins or part the yarrow stalks, and build a figure of six lines, one of 64. Some lines change, and turn it into another.
+
+It grew out of [HEXON for the Atari 2600](https://hexon-2600.retroverse.studio/), which you can play now, and it is a sibling of [NUMERON](https://numeron.retroverse.studio/), [ASTRON](https://astron.retroverse.studio/) and [ARCANON](https://arcanon.retroverse.studio/).
+
+**Status, 2026-12-26:** just begun. The coins, the stalks and the readings work and are tested, and there is no page to use them on yet. Two scenes have been painted in three looks, to choose one from.
+
+![Fire over a lake and thunder under a mountain, each in ink, as a coloured woodblock and in storybook paint](art/trials/looks.jpg)
+
+[`BRIEF.md`](BRIEF.md) says what is planned and [`JOURNAL.md`](JOURNAL.md) tells how it goes.
+
+The coins and the stalks are fair. The I Ching is a very old Chinese book that people still use, and its meaning belongs to that tradition. It is for fun: there is no scientific evidence that it tells anybody anything, and nothing here predicts anything.
+
+## Two ways to ask
+
+| The line | Three coins | Yarrow stalks |
+| --- | --- | --- |
+| 6, broken and changing | 2 in 16 | 1 in 16 |
+| 7, solid and staying | 6 in 16 | 5 in 16 |
+| 8, broken and staying | 6 in 16 | 7 in 16 |
+| 9, solid and changing | 2 in 16 | 3 in 16 |
+
+The stalks are the older way. You part 49 of them into two heaps, count the heaps off in fours, and do that three times for each line. Here you choose where they part, and the hand lands within two stalks of it, so the odds stay as they are in the table wherever you choose. The tests work that out exactly.
+
+## To run it
+
+You need [Node](https://nodejs.org/) 20 or later and [pnpm](https://pnpm.io/).
+
+```sh
+pnpm install
+pnpm test
+```
+
+`src/core/` holds the rules, with nothing of the screen in them. `tools/words.py` brings the words over from the cartridge's own files, if `hexon-2600` is in the folder beside this one. `tools/paint.py` holds what each landscape shows.
+
+## Where the words come from
+
+The short readings are our own, from the cartridge, and they are not a translation. The serious ones were compared with James Legge's English translation, *The Yî King*, volume 16 of *The Sacred Books of the East*, Oxford, 1882. It is out of copyright, and you can [read it at the Internet Archive](https://archive.org/details/sacredbooksofchi16conf).
+
+## Earlier work
+
+HEXON has none of these programs' code, words or pictures. They came first.
+
+- [**Oracle of Changes**](https://github.com/limjiechao/project-2), by Lim Jiechao, where you click a gap between the stalks to part them. Parting them by hand is an idea from there.
+- [**The I-Ching, the Oracle of Changes**](https://github.com/mikhael28/i-ching) (MIT), by Michael Litchev, which uses the stalks.
+- [**i-ching**](https://github.com/jesshewitt/i-ching) (MIT), a small web app with three coins and a new translation from Richard Wilhelm's German.
+- [**i-ching**](https://github.com/Velfi/i-ching) (MIT or Apache), a library in Rust, and a program for the command line.
+- [**i-ching.el**](https://codeberg.org/zzkt/i-ching), for the Emacs editor, with coins and stalks.
+- **ching**, the Unix program that comes with [NetBSD](https://man.netbsd.org/ching.6).
+- **On home computers:** a program for the Apple in ["Predicting the future"](https://www.atarimagazines.com/creative/v9n3/188_Predicting_the_future.php), by Michael Crichton, in *Creative Computing*, March 1983; [**I Ching**](https://timexsinclair.com/computer_media/i-ching/index.html) for the Timex Sinclair 2068, by Thomas Simon; and [**Atar-I Ching**](https://www.atarimagazines.com/v8n4/atariching.php), by Patrick Harvey, in *Antic*, August 1989.
+
+## Who made this, and how
+
+HEXON is made with the help of generative AI models, under the direction of Michael Borck. [`AI-USE.md`](AI-USE.md) says which parts, and how the work is checked.
+
+MIT licence. If you find a mistake, please [open an issue](https://github.com/retroverse-studios/hexon/issues) or send a pull request.
