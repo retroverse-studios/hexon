@@ -6,7 +6,7 @@ It grew out of [HEXON for the Atari 2600](https://hexon-2600.retroverse.studio/)
 
 **[Sit down at the table](https://hexon.retroverse.studio/)**
 
-**Status, 2026-12-26:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Longer readings, Legge's own words and saved readings come next.
+**Status, 2026-12-26:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Every figure and every changing line has a longer reading, in warm, funny or serious words. Legge's own words and saved readings come next.
 
 ![The 64 landscapes, in the look of ink and wash with one red](art/ink.jpg)
 
@@ -36,11 +36,11 @@ pnpm test
 pnpm build
 ```
 
-`src/core/` holds the rules, with nothing of the screen in them, and `src/ui/` is the table. `tools/words.py` brings the words over from the cartridge's own files, if `hexon-2600` is in the folder beside this one. `tools/paint.py` holds what each landscape shows, `art/picked.json` says which painting was chosen, and `tools/pack.py` trims them for the page. The three looks on trial are in [`art/trials/`](art/trials/looks.jpg).
+`src/core/` holds the rules, with nothing of the screen in them, `words/` holds the readings, and `src/ui/` is the table. `tools/words.py` brings the words over from the cartridge's own files, if `hexon-2600` is in the folder beside this one. `tools/paint.py` holds what each landscape shows, `art/picked.json` says which painting was chosen, and `tools/pack.py` trims them for the page. The three looks on trial are in [`art/trials/`](art/trials/looks.jpg).
 
 ## Where the words come from
 
-The short readings are our own, from the cartridge, and they are not a translation. The serious ones were compared with James Legge's English translation, *The Yî King*, volume 16 of *The Sacred Books of the East*, Oxford, 1882. It is out of copyright, and you can [read it at the Internet Archive](https://archive.org/details/sacredbooksofchi16conf).
+The readings are our own and they are not a translation. The long ones are in [`words/`](words/), one file for each voice, and the short ones are the cartridge's. The serious ones were compared with James Legge's English translation, *The Yî King*, volume 16 of *The Sacred Books of the East*, Oxford, 1882. It is out of copyright, and you can [read it at the Internet Archive](https://archive.org/details/sacredbooksofchi16conf).
 
 ## Earlier work
 

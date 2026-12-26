@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { ODDS, type Line } from '../core/ask';
+import { load, opening, type Long } from '../core/long';
 import { link, read, unlink, type Figure, type Voice } from '../core/reading';
 import { Bars } from './Bars';
 import { Coins } from './Coins';
@@ -66,7 +67,7 @@ export function App() {
       </main>
       <footer>
         <p>It is for fun. The coins and the stalks are fair, and there is no scientific evidence that they tell you anything. Nothing here predicts anything.</p>
-        <p>The I Ching is a very old Chinese book, and people still use it. The short words here are our own, compared with James Legge’s translation of 1882. <a href={CODE + '#earlier-work'}>Other people’s programs came first</a>.</p>
+        <p>The I Ching is a very old Chinese book, and people still use it. The words here are our own. The serious ones were checked against James Legge’s translation of 1882, line by line. <a href={CODE + '#earlier-work'}>Other people’s programs came first</a>.</p>
         <p>HEXON is made by <a href="https://2600.retroverse.studio/">RetroVerse Studios</a> with the help of generative AI models, the paintings included. <a href={CODE + '/blob/main/AI-USE.md'}>How AI was used</a>.</p>
       </footer>
     </>
@@ -115,6 +116,15 @@ function Reading({ head, lines, voice, setVoice, question, again }: {
   const after = useRef<HTMLHeadingElement>(null);
   useEffect(() => { if (turned) after.current?.focus({ preventScroll: true }); }, [turned]);
   const f = turned && next ? next : now;
+  // The long words come in a file of their own for each voice. If one cannot be fetched, the cartridge's short words stand in.
+  const [long, setLong] = useState<{ voice: Voice; all: Long[] | null } | null>(null);
+  useEffect(() => {
+    let on = true;
+    load(voice).then((all) => on && setLong({ voice, all }), () => on && setLong({ voice, all: null }));
+    return () => { on = false; };
+  }, [voice]);
+  const said = long && { voice: long.voice, of: (g: Figure): Long => long.all?.[g.number - 1] ?? g.says[long.voice] };
+  const [first, rest] = said ? opening(turned ? said.of(f).next : said.of(f).now) : ['', ''];
   const copy = () => navigator.clipboard.writeText(location.href).then(() => setCopied('Copied.'), () => setCopied('Copy the address at the top of the browser.'));
   return (
     <article className="reading">
@@ -123,19 +133,20 @@ function Reading({ head, lines, voice, setVoice, question, again }: {
         <img src={picture(now)} width="1160" height="792" alt={`Ink landscape for ${now.name}: ${now.above.toLowerCase()} above, ${now.below.toLowerCase()} below`} />
         {next && <img className={'over' + (turned ? ' on' : '')} src={picture(next)} width="1160" height="792" alt={turned ? `Ink landscape for ${next.name}: ${next.above.toLowerCase()} above, ${next.below.toLowerCase()} below` : ''} />}
       </div>
-      <div className="says">
+      <div className="says" aria-busy={!said}>
         <Bars lines={lines} turned={turned} />
         <div>
           <p className="small">{turned ? 'What it is turning into' : 'How things are'}</p>
           <h1 ref={turned ? after : head} tabIndex={-1}>{f.number}. {f.name}</h1>
           <p className="small">{f.chinese}. {f.above} above, {f.below.toLowerCase()} below.</p>
-          <p className="words">{turned ? f.says[voice].next : f.says[voice].now}</p>
+          <p className="words">{first}</p>
+          {rest && <p className="more">{rest}</p>}
         </div>
       </div>
       {!turned && (next ? (
         <section className="moving">
           <h2>{changing.length === 1 ? 'One line is changing' : `${changing.length} lines are changing`}</h2>
-          <ol>{changing.map((i) => <li key={i}><span>{NTH[i]} line</span>{now.says[voice].lines[i]}</li>)}</ol>
+          <ol>{changing.map((i) => <li key={i}><span>{NTH[i]} line</span>{said?.of(now).lines[i]}</li>)}</ol>
           <button className="go" onClick={() => { turn(true); document.querySelector('.scroll')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }}>Let {changing.length === 1 ? 'it' : 'them'} change</button>
         </section>
       ) : <p className="moving">No line is changing. This figure is the whole answer.</p>)}

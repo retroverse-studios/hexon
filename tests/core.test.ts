@@ -3,6 +3,7 @@ import cases from './cases.json';
 import { below, coins, dice, divide, ODDS, part, STALKS, stalks, type Line, type Roll } from '../src/core/ask';
 import { link, read, unlink } from '../src/core/reading';
 import words from '../src/core/words.json';
+import { load, opening } from '../src/core/long';
 
 /** Every way the stalks can part, followed to the end, with how likely each is. */
 function exact(where: (n: number) => number[]) {
@@ -86,5 +87,25 @@ describe('a reading', () => {
   });
   it('refuses a link that nobody could throw', () => {
     for (const bad of ['', '#', '#777777', '#7777774', '#5777771', '#77777771']) expect(unlink(bad)).toBeNull();
+  });
+});
+
+describe('the longer readings', () => {
+  for (const voice of ['warm', 'funny', 'serious'] as const) it(`are all there and all different, ${voice}`, async () => {
+    const all = await load(voice);
+    expect(all).toHaveLength(64);
+    const every = all.flatMap((f) => [f.now, f.next, ...f.lines]);
+    expect(new Set(every).size).toBe(64 * 8);
+    for (const t of every) {
+      expect(t).toMatch(/^[A-Z“].*[.!?]”?$/);
+      expect(t).not.toMatch(/[—–"']|\s\s/);
+      expect((t.match(/“/g) ?? []).length, t).toBe((t.match(/”/g) ?? []).length);
+    }
+    for (const f of all) {
+      expect(f.now.length).toBeGreaterThan(150);
+      const [first, rest] = opening(f.now);
+      expect(first.length, first).toBeLessThan(110);
+      expect(rest.length).toBeGreaterThan(80);
+    }
   });
 });

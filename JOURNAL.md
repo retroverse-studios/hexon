@@ -13,3 +13,7 @@
 **What went wrong after that.** The one red in the palette went into the water, and Joy became a lake of blood. Thunder grew roots like a tree. A tiger had a tail at each end. Fourteen were painted again. The sagging beam was the last to give in. It was to be a bridge that sags, and four times out of four the bridge arched upward, so now it is an old house with a tired roof.
 
 **The table.** While the paint dried, the page was built: three coins to shake, a bundle of stalks to part, and a painting that melts into the next when the lines change.
+
+**Room to say more.** The cartridge's readings are two rows on a television, and under a big painting they looked lonely. Michael said the short lines were for the Atari. So this page has its own: 1,536 passages, about 47,000 words, for each figure, what it turns into, and each of its six lines, in three voices.
+
+**Half of one voice thrown away.** The first draft of the serious lines for figures 33 to 64 came out too close to the wording of a well-known modern translation, which is still in copyright. They were dropped and written again with Legge's text of 1882 open beside them. The second try was too playful, so it became the funny voice, and the serious lines were written a third time.

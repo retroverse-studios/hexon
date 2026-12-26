@@ -71,11 +71,14 @@ td { font-variant-numeric: tabular-nums; }
 .scroll img { width: 100%; mix-blend-mode: multiply; }
 .scroll .over { position: absolute; inset: 0; opacity: 0; mix-blend-mode: normal; transition: opacity 2.8s ease; }
 .scroll .over.on { opacity: 1; }
-.says { display: grid; grid-template-columns: minmax(0, 13rem) minmax(0, 1fr); gap: 1.6rem 3.5rem; align-items: center; }
+.says { display: grid; grid-template-columns: minmax(0, 13rem) minmax(0, 1fr); gap: 1.6rem 3.5rem; align-items: start; }
+.says .bars { margin-top: 0.8rem; }
+h1[tabindex="-1"] { outline: none; }
 .says p { margin-bottom: 0.3rem; }
 .words { font: 500 clamp(1.6rem, 3vw, 2.200rem)/1.25 Alegreya, serif; margin-top: 0.9rem; text-wrap: pretty; }
+.more { font-size: 1.4rem; line-height: 1.5; max-width: 40rem; margin-top: 0.9rem; }
 .moving:is(section, p) { margin-top: 2.6rem; }
-.moving ol { list-style: none; padding: 0; margin: 1rem 0 1.4rem; display: grid; gap: 0.9rem; font-size: 1.4rem; line-height: 1.35; }
+.moving ol { list-style: none; padding: 0; margin: 1rem 0 1.6rem; display: grid; gap: 1.2rem; font-size: 1.4rem; line-height: 1.5; max-width: 44rem; }
 .moving li span { display: block; color: var(--red); font-size: 1.1rem; }
 .after { display: flex; flex-wrap: wrap; gap: 0.6rem 1.6rem; align-items: center; margin: 2.8rem 0 0.6rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
 footer { padding: 1.5rem var(--side) 2.5rem; font-size: 1.08rem; color: var(--soft); }
@@ -86,7 +89,9 @@ footer p { max-width: 46rem; margin-bottom: 0.6rem; }
   .table { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; min-height: 0; }
   .so-far { width: min(100%, 11rem); margin: 0 auto; text-align: center; }
   .so-far .bars { gap: 0.4rem; } .so-far .bars i { height: 0.75rem; } .so-far p { margin: 0.5rem 0 0; }
-  .says { grid-template-columns: 5.200rem minmax(0, 1fr); gap: 1.200rem; align-items: start; }
+  .says { grid-template-columns: 5.200rem minmax(0, 1fr); gap: 0 1.200rem; }
+  .says > div:last-child { display: contents; } .says > div:last-child > * { grid-column: 2; } .says .bars { grid-row: 1 / span 3; }
+  .says > div:last-child > :is(.words, .more) { grid-column: 1 / -1; }
   .says .bars { gap: 0.35rem; margin-top: 0.6rem; } .says .bars i { height: 0.55rem; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
