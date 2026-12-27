@@ -23,7 +23,7 @@ for n in range(1, 65):
     im = im.crop((38, 26, im.width - 38, im.height - 26))
     im = ImageOps.fit(im, SIZE, Image.LANCZOS)
     im.save(os.path.join(HERE, "public", "art", "ink", f"{n:02d}.webp"), quality=80, method=6)
-    im.resize((232, 158), Image.LANCZOS).save(os.path.join(HERE, "public", "art", "small", f"{n:02d}.webp"), quality=76, method=6)
+    im.resize((360, 246), Image.LANCZOS).save(os.path.join(HERE, "public", "art", "small", f"{n:02d}.webp"), quality=74, method=6)
     small.append((n, im.resize((290, 198), Image.LANCZOS)))
 sheet = Image.new("RGB", (8 * 298 + 8, 8 * 206 + 8), (241, 235, 221))
 for n, im in small:

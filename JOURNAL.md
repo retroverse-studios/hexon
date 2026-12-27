@@ -33,3 +33,7 @@
 **Two shelves that talk.** The Atari version's page has saved readings of its own, and both pages keep a reading as the same seven digits. So a file saved on one loads on the other. The Atari page has no notes, and leaves them out.
 
 **Not losing the note.** It is easy to write a few lines and then press Ask something else. The page asks first. A reload does not lose them either, because the browser keeps what was typed with that page.
+
+**All 64, to walk around in.** Until now you only saw the figures you threw, and with coins it could be months before the last one turned up. Now there is a page with all of them. You can ask for the ones with fire above, or a lake below. Each has a page of its own, with its name in Chinese, its halves, and everything HEXON says about it.
+
+**Four characters with two sounds.** The names in characters were looked up and then checked against the sounds HEXON already had. Sixty agreed with the computer's dictionary. The other four, 屯, 否, 解 and 噬嗑, are said differently when they are the names of figures.

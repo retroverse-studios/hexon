@@ -40,7 +40,7 @@ export function Shelf({ list, onList, onOpen }: { list: Saved[]; onList: (l: Sav
           return (
             <li key={r.id}>
               <button className="open" onClick={() => onOpen(r)}>
-                <img src={`./art/small/${String(now.number).padStart(2, '0')}.webp`} width="232" height="158" alt="" loading="lazy" />
+                <img src={`./art/small/${String(now.number).padStart(2, '0')}.webp`} width="360" height="246" alt="" loading="lazy" />
                 <span><b>{r.asked || what}</b> <span>{r.asked && `${what}. `}{day(r.saved)}</span> {r.note && <i>{r.note}</i>}</span>
               </button>
               <button className="plain" aria-label={`Delete: ${r.asked || what}`} onClick={() => attempt(() => { onList(take(localStorage, r.id)); setGone({ r, at }); say(`Deleted: ${r.asked || what}.`); name.current?.focus({ preventScroll: true }); })}>Delete</button>

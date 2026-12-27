@@ -1,15 +1,18 @@
 import { useEffect, useRef, useState } from 'react';
 import { ODDS, type Line } from '../core/ask';
-import { load, opening, type Long } from '../core/long';
-import { link, read, unlink, type Figure, type Voice } from '../core/reading';
+import { placeOf } from '../core/figures';
+import { opening } from '../core/long';
+import { FIGURES, link, read, unlink, type Figure, type Voice } from '../core/reading';
 import { put, read as shelf, type Saved } from '../core/shelf';
 import { Bars } from './Bars';
 import { Coins } from './Coins';
+import { Figures } from './Figures';
 import { Keep } from './Keep';
 import { Old } from './Old';
 import { Own } from './Own';
 import { Shelf } from './Shelf';
 import { Stalks } from './Stalks';
+import { useLong } from './useLong';
 
 type Way = 'coins' | 'stalks' | 'own';
 const NTH = ['First', 'Second', 'Third', 'Fourth', 'Fifth', 'Top'];
@@ -17,6 +20,7 @@ const CARTRIDGE = 'https://hexon-2600.retroverse.studio/';
 const CODE = 'https://github.com/retroverse-studios/hexon';
 const picture = (f: Figure) => `./art/ink/${String(f.number).padStart(2, '0')}.webp`;
 
+const TITLE = document.title;
 type Draft = { id: string | null; asked: string; note: string };
 /** A browser may refuse to say what it has stored. */
 const stored = (): Saved[] => { try { return shelf(localStorage); } catch { return []; } };
@@ -27,6 +31,7 @@ export function App() {
   const [lines, setLines] = useState<Line[]>([]);
   const [voice, setVoice] = useState<Voice>('warm');
   const [reading, setReading] = useState(false);
+  const [place, setPlace] = useState(() => placeOf(location.hash));
   const [list, setList] = useState(stored);
   const [kept, setKept] = useState<Saved | null>(null);
   const [note, setNote] = useState('');
@@ -38,6 +43,9 @@ export function App() {
   // A link with a reading in it, from the cartridge's QR code or from a friend, or one that was saved here.
   useEffect(() => {
     const open = () => {
+      const to = placeOf(location.hash);
+      setPlace(to);
+      if (to) { clear(); return; }
       const got = unlink(location.hash);
       if (!got) { if (!location.hash) clear(); return; }
       const had = history.state as Draft | null, code = link(got.lines, got.voice);
@@ -55,13 +63,14 @@ export function App() {
     const t = setTimeout(() => history.replaceState({ id: kept?.id ?? null, asked: question, note } satisfies Draft, ''), 300);
     return () => clearTimeout(t);
   }, [reading, kept, question, note]);
-  useEffect(() => { if (way || reading) top.current?.focus(); scrollTo(0, 0); }, [way, reading]);
+  useEffect(() => { if (place) return; if (way || reading) top.current?.focus(); scrollTo(0, 0); }, [way, reading, place]);
+  useEffect(() => { document.title = typeof place === 'number' ? `${FIGURES[place - 1]!.name}: HEXON` : place ? 'The 64 figures: HEXON' : TITLE; }, [place]);
 
   const lay = (l: Line[], v: Voice, mine: Saved | null) => {
     clear();
     setLines(l); setVoice(v); setKept(mine); ask(mine?.asked ?? ''); setNote(mine?.note ?? ''); setReading(true);
   };
-  const leave = () => { history.replaceState(null, '', location.pathname); clear(); };
+  const leave = () => { history[place ? 'pushState' : 'replaceState'](null, '', location.pathname); setPlace(null); clear(); };
   // Going on to another question, or to the front, does not drop a note without asking.
   const loose = note.trim() !== (kept?.note ?? '') || (kept !== null && question.trim() !== kept.asked);
   const again = () => { if (reading && loose) setLeaving(true); else leave(); };
@@ -78,11 +87,13 @@ export function App() {
     <>
       <header className="bar">
         <button className="brand" onClick={again}>HEXON</button>
-        {!way && !reading && list.length > 0 && <button className="plain" onClick={() => document.getElementById('readings')?.scrollIntoView()}>Your readings ({list.length})</button>}
+        <a href="#figures" aria-current={place === 'all' ? 'page' : undefined}>The 64 figures</a>
+        {!way && !reading && !place && list.length > 0 && <button className="plain" onClick={() => document.getElementById('readings')?.scrollIntoView()}>Your readings ({list.length})</button>}
         <a href={CARTRIDGE}>The Atari version</a>
       </header>
       <main>
-        {reading ? <Reading key={lines.join('')} head={top} lines={lines} voice={voice} setVoice={setVoice} question={question} again={again}>
+        {place ? <Figures place={place} voice={voice} setVoice={setVoice} />
+          : reading ? <Reading key={lines.join('')} head={top} lines={lines} voice={voice} setVoice={setVoice} question={question} again={again}>
             <Keep question={question} ask={(q) => { ask(q); say(''); setLeaving(false); }} note={note} write={(n) => { setNote(n); say(''); setLeaving(false); }}
               saved={kept !== null} changed={loose || kept?.code !== link(lines, voice)} said={said} leaving={leaving} save={save} leave={leave} />
           </Reading>
@@ -122,7 +133,7 @@ function Front({ question, ask, choose }: { question: string; ask: (q: string) =
       <img className="wide" src="./art/ink/38.webp" width="1160" height="792" alt="An ink landscape: a red sun like a fire over a still lake, with one small boat" />
       <div>
         <h1>Think of a question</h1>
-        <p className="lead">Build a figure of six lines, one at a time. There are 64 figures, and each has a landscape. Some lines change, and turn it into another.</p>
+        <p className="lead">Build a figure of six lines, one at a time. There are <a href="#figures">64 figures</a>, and each has a landscape. Some lines change, and turn it into another.</p>
         <label className="asked">Your question, if you want to write it down
           <input value={question} maxLength={140} autoComplete="off" onChange={(e) => ask(e.target.value)} />
         </label>
@@ -158,15 +169,8 @@ function Reading({ head, lines, voice, setVoice, question, again, children }: {
   const after = useRef<HTMLHeadingElement>(null);
   useEffect(() => { if (turned) after.current?.focus({ preventScroll: true }); }, [turned]);
   const f = turned && next ? next : now;
-  // The long words come in a file of their own for each voice. If one cannot be fetched, the cartridge's short words stand in.
-  const [long, setLong] = useState<{ voice: Voice; all: Long[] | null } | null>(null);
-  useEffect(() => {
-    let on = true;
-    load(voice).then((all) => on && setLong({ voice, all }), () => on && setLong({ voice, all: null }));
-    return () => { on = false; };
-  }, [voice]);
-  const said = long && { voice: long.voice, of: (g: Figure): Long => long.all?.[g.number - 1] ?? g.says[long.voice] };
-  const [first, rest] = said ? opening(turned ? said.of(f).next : said.of(f).now) : ['', ''];
+  const said = useLong(voice);
+  const [first, rest] = said ? opening(turned ? said(f).next : said(f).now) : ['', ''];
   const copy = () => navigator.clipboard.writeText(location.href).then(() => setCopied('Copied.'), () => setCopied('Copy the address at the top of the browser.'));
   return (
     <article className="reading">
@@ -180,7 +184,7 @@ function Reading({ head, lines, voice, setVoice, question, again, children }: {
         <div>
           <p className="small">{turned ? 'What it is turning into' : 'How things are'}</p>
           <h1 ref={turned ? after : head} tabIndex={-1}>{f.number}. {f.name}</h1>
-          <p className="small">{f.chinese}. {f.above} above, {f.below.toLowerCase()} below.</p>
+          <p className="small">{f.chinese} <span lang="zh-Hant" className="hanzi">{f.hanzi}</span>. {f.above} above, {f.below.toLowerCase()} below.</p>
           <p className="words">{first}</p>
           {rest && <p className="more">{rest}</p>}
         </div>
@@ -188,7 +192,7 @@ function Reading({ head, lines, voice, setVoice, question, again, children }: {
       {!turned && (next ? (
         <section className="moving">
           <h2>{changing.length === 1 ? 'One line is changing' : `${changing.length} lines are changing`}</h2>
-          <ol>{changing.map((i) => <li key={i}><span>{NTH[i]} line</span>{said?.of(now).lines[i]}</li>)}</ol>
+          <ol>{changing.map((i) => <li key={i}><span>{NTH[i]} line</span>{said?.(now).lines[i]}</li>)}</ol>
           <button className="go" onClick={() => { turn(true); document.querySelector('.scroll')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }}>Let {changing.length === 1 ? 'it' : 'them'} change</button>
         </section>
       ) : <p className="moving">No line is changing. This figure is the whole answer.</p>)}

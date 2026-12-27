@@ -22,7 +22,7 @@ A quiet table in a browser, on a computer or a phone. You think of a question, c
 - **A landscape for each of the 64 figures,** painted, made from the figure's two halves. When the lines change, one melts into the next.
 - **A longer reading,** warm, funny or serious, in place of the cartridge's short words: what the figure might have to do with a question, in plain words.
 - **Legge's own words,** in a part that opens. The scanned copy had mistakes in it, and they were cleaned up first.
-- **All 64 to browse,** with the two halves, the Chinese name and the Chinese character.
+- **All 64 to browse,** with the two halves, the Chinese name and the Chinese character. **Built.**
 - **Saved readings,** with the question and a note, kept in the browser, as ARCANON does. The cartridge page's files load here too, and these load there. **Built.**
 
 ## Order
@@ -33,6 +33,7 @@ A quiet table in a browser, on a computer or a phone. You think of a question, c
 4. The 64 paintings. **Done.**
 5. The longer readings. **Written.** They replace the cartridge's short words here. Legge's text opens under them. **Done.**
 6. Saved readings. **Built.**
-7. All 64 to browse, printing, and the front page.
+7. All 64 to browse. **Built.**
+8. Printing, and the front page.
 
 *Open:* more than one style of painting, as ARCANON has a pack for each reader.

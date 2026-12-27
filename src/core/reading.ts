@@ -3,6 +3,7 @@ import type { Line } from './ask';
 
 export type Voice = 'warm' | 'funny' | 'serious';
 export type Figure = (typeof words.figures)[number];
+export const FIGURES: readonly Figure[] = words.figures;
 
 /** The figure these lines make now, and what it turns into. A solid line is a 1, and the lowest line comes first. */
 const key = (lines: readonly Line[], after: boolean) =>
