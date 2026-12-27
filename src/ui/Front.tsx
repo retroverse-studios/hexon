@@ -73,6 +73,15 @@ export function Front({ question, ask, choose, list, shelf }: {
         </table>
       </section>
 
+      <section className="volume">
+        <a href="./hexon-book.pdf"><img src="./art/book.webp" width="1400" height="495" alt="The book open at figure 50, The cooking pot: the painting on the left, and its name, lines and reading on the right" loading="lazy" /></a>
+        <div>
+          <h2>A book of it, to keep</h2>
+          <p className="lead">All 64 landscapes, each facing its words, with how to throw coins and count the stalks. You can print it and do this at a kitchen table with no screen at all.</p>
+          <p><a href="./hexon-book.pdf">Get the book</a>, free, as a PDF. It is 140 pages of A4 on its side, and 14 MB.</p>
+        </div>
+      </section>
+
       <section className="book">
         <h2>A very old book</h2>
         <div>

@@ -8,7 +8,7 @@ It grew out of [HEXON for the Atari 2600](https://hexon-2600.retroverse.studio/)
 
 **[Sit down at the table](https://hexon.retroverse.studio/)**
 
-**Status, 2026-12-27:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Every figure and every changing line has a longer reading, in warm, funny or serious words. James Legge's translation of 1882 opens under each one. You can keep a reading in your browser, with your question and a note. [All 64 figures](https://hexon.retroverse.studio/#figures) can be browsed, with their two halves and their names in Chinese. A reading prints on one sheet of paper, with both landscapes, your question and your note. On the front page there are six lines to press, and the landscape changes with each one.
+**Status, 2026-12-27:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Every figure and every changing line has a longer reading, in warm, funny or serious words. James Legge's translation of 1882 opens under each one. You can keep a reading in your browser, with your question and a note. [All 64 figures](https://hexon.retroverse.studio/#figures) can be browsed, with their two halves and their names in Chinese. There is [a book of all 64](https://hexon.retroverse.studio/hexon-book.pdf) to print, with each painting facing its words. A reading prints on one sheet of paper, with both landscapes, your question and your note. On the front page there are six lines to press, and the landscape changes with each one.
 
 ![The 64 landscapes, in the look of ink and wash with one red](art/ink.jpg)
 
@@ -40,7 +40,7 @@ pnpm test
 pnpm build
 ```
 
-`src/core/` holds the rules, with nothing of the screen in them, `words/` holds the readings, and `src/ui/` is the table. `tools/words.py` brings the words over from the cartridge's own files, if `hexon-2600` is in the folder beside this one. `tools/paint.py` holds what each landscape shows, `art/picked.json` says which painting was chosen, and `tools/pack.py` trims them for the page. The three looks on trial are in [`art/trials/`](art/trials/looks.jpg).
+`src/core/` holds the rules, with nothing of the screen in them, `words/` holds the readings, and `src/ui/` is the table. `tools/words.py` brings the words over from the cartridge's own files, if `hexon-2600` is in the folder beside this one. `tools/paint.py` holds what each landscape shows, `art/picked.json` says which painting was chosen, and `tools/pack.py` trims them for the page. `tools/book.py` makes the book, and needs Chrome, Pillow and pypdf. The three looks on trial are in [`art/trials/`](art/trials/looks.jpg).
 
 ## Where the words come from
 

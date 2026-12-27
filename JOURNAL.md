@@ -47,3 +47,5 @@
 **Press a line.** The hard thing to explain is what it means for a line to change. So under the question there are six lines you can press. Each press turns one over, and the landscape goes with it. That took the place of a paragraph.
 
 **The paper had an edge.** The painting's paper was a little yellower than the page, so you could see where it stopped. Now its paper is made pure white and laid over the page like a transparency, and the edge has gone.
+
+**A book.** Michael asked if the pictures and their meanings could be a PDF for people to download. The first layout had the painting at the top of an upright page and the words squeezed in below, and 35 of the 64 ran on to a second page. The paintings are almost exactly the shape of a sheet of A4 on its side. So the book lies on its side now, with a painting filling each left page and its words facing it. The opening pages show how to use three coins, or fifty barbecue skewers, so the book works with no computer.

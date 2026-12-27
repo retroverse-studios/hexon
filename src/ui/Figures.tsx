@@ -31,7 +31,7 @@ export function Figures({ place, voice, setVoice }: { place: 'all' | number; voi
   return (
     <section className="figures">
       <h1 ref={top} tabIndex={-1}>The 64 figures</h1>
-      <p className="lead">Each has two halves of three lines. There are eight halves, and each is something in the world: heaven, a lake, fire, thunder, wind, water, a mountain and the earth. Eight above and eight below make 64.</p>
+      <p className="lead">Each has two halves of three lines. There are eight halves, and each is something in the world: heaven, a lake, fire, thunder, wind, water, a mountain and the earth. Eight above and eight below make 64. They are all in <a href="./hexon-book.pdf">a book you can print</a>, too (PDF, 14 MB).</p>
       <div className="pickers">
         {pick('Above', above, setAbove)}
         {pick('Below', below, setBelow)}
