@@ -138,4 +138,40 @@ footer p { max-width: 46rem; margin-bottom: 0.6rem; }
   .cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 8rem), 1fr)); gap: 1.4rem 1rem; } .cards .hanzi { font-size: 1.5rem; } .cards b { font-size: 1.25rem; }
   .says .bars { gap: 0.35rem; margin-top: 0.6rem; } .says .bars i { height: 0.55rem; }
 }
+
+/* On paper: a reading has a sheet of its own, and a figure's page prints as it is, without the buttons. */
+.paper { display: none; }
+@media print {
+  @page { margin: 13mm; }
+  body { background: #fff; color: #000; font-size: 11pt; line-height: 1.38; }
+  .bar, footer, .turns, .after, .pickers, .shelf, .old:not([open]), .old summary { display: none; }
+  body:has(.paper) main { display: none; }
+  main { padding: 0; }
+  h1 { font-size: 22pt; } h2 { font-size: 14pt; break-after: avoid; }
+  p { margin: 0 0 2mm; orphans: 3; widows: 3; }
+  .small { font-size: 10pt; color: #000; }
+  img { mix-blend-mode: normal !important; }
+  .bars { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .paper { display: block; }
+  .paper h1 { max-width: 100%; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 9mm; margin-top: 3mm; }
+  .alone { max-width: 125mm; margin-top: 3mm; }
+  .paper article > img { width: 100%; }
+  .sign { display: grid; grid-template-columns: 17mm 1fr; gap: 7mm; align-items: start; margin: 3mm 0 2mm; }
+  .sign p { margin: 0; font-size: 10pt; }
+  .sign .bars { gap: 1.3mm; margin-top: 1.5mm; }
+  .sign .bars i, .one .says .bars i { height: 2mm; }
+  /* red may come out black, so a line that changes has a mark as well */
+  .sign .bars i.moving { position: relative; }
+  .sign .bars i.moving::after { content: ''; position: absolute; left: calc(100% + 1.3mm); top: 0; width: 2mm; height: 2mm; border-radius: 50%; background: var(--red); }
+  .lines { margin-top: 4mm; } .lines h2 { margin-bottom: 1.5mm; } .lines p { break-inside: avoid; }
+  .noted { margin-top: 5mm; } .noted p { white-space: pre-wrap; overflow-wrap: anywhere; } .noted i { display: block; height: 9mm; border-bottom: 0.3mm solid #999; }
+  .fun { margin-top: 5mm; font-size: 9pt; }
+  .one .scroll { width: 120mm; margin: 0 0 4mm; }
+  .one .says { grid-template-columns: 26mm 1fr; gap: 0 9mm; } .one .says .bars { gap: 1.6mm; margin-top: 3mm; }
+  .one .name .hanzi { font-size: 30pt; }
+  .words { font-size: 16pt; } .more, .one .moving > p, .moving ol { font-size: 11pt; max-width: none; line-height: 1.38; }
+  .one .moving { margin-top: 5mm; } .one .moving > p { margin: 1mm 0 4mm; } .moving ol { gap: 2mm; margin: 1mm 0 0; } .moving li { break-inside: avoid; } .moving li span, .old li span { font-size: 10pt; }
+  .old { margin-top: 5mm; max-width: none; }
+}
 @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

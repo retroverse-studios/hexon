@@ -10,7 +10,8 @@ import { Figures } from './Figures';
 import { Keep } from './Keep';
 import { Old } from './Old';
 import { Own } from './Own';
-import { Shelf } from './Shelf';
+import { Paper } from './Paper';
+import { day, Shelf } from './Shelf';
 import { Stalks } from './Stalks';
 import { useLong } from './useLong';
 
@@ -64,7 +65,7 @@ export function App() {
     return () => clearTimeout(t);
   }, [reading, kept, question, note]);
   useEffect(() => { if (place) return; if (way || reading) top.current?.focus(); scrollTo(0, 0); }, [way, reading, place]);
-  useEffect(() => { document.title = typeof place === 'number' ? `${FIGURES[place - 1]!.name}: HEXON` : place ? 'The 64 figures: HEXON' : TITLE; }, [place]);
+  useEffect(() => { document.title = typeof place === 'number' ? `${FIGURES[place - 1]!.name}: HEXON` : place ? 'The 64 figures: HEXON' : reading ? `${read(lines).now.name}: HEXON` : TITLE; }, [place, reading, lines]);
 
   const lay = (l: Line[], v: Voice, mine: Saved | null) => {
     clear();
@@ -79,7 +80,7 @@ export function App() {
       const one = put(localStorage, { id: kept?.id ?? null, code: link(lines, voice), asked: question, note });
       setKept(one); ask(one.asked); setNote(one.note); setList(stored()); setLeaving(false);
       say('Saved in this browser.');
-    } catch { setLeaving(false); say('This browser will not store anything for this page, so it cannot be saved. You can still copy the link.'); }
+    } catch { setLeaving(false); say('This browser will not store anything for this page, so it cannot be saved. You can still print it, or copy the link.'); }
   };
   const show = (l: Line[]) => { setLines(l); setReading(true); };
 
@@ -123,6 +124,7 @@ export function App() {
         <p>The I Ching is a very old Chinese book, and people still use it. The words here are our own. The serious ones were checked against James Legge’s translation of 1882, line by line, and his own words open under each reading. <a href={CODE + '#earlier-work'}>Other people’s programs came first</a>.</p>
         <p>HEXON is made by <a href="https://2600.retroverse.studio/">RetroVerse Studios</a> with the help of generative AI models, the paintings included. <a href={CODE + '/blob/main/AI-USE.md'}>How AI was used</a>.</p>
       </footer>
+      {reading && !place && <Paper lines={lines} voice={voice} asked={question} note={note} when={day(kept?.saved ?? new Date().toISOString())} />}
     </>
   );
 }
@@ -201,6 +203,7 @@ function Reading({ head, lines, voice, setVoice, question, again, children }: {
       {children}
       <div className="after">
         <label>The words <select value={voice} onChange={(e) => setVoice(e.target.value as Voice)}><option>warm</option><option>funny</option><option>serious</option></select></label>
+        <button className="plain" disabled={!said} onClick={() => print()}>Print it</button>
         <button className="plain" onClick={copy}>Copy a link to this</button>
         <button className="plain" onClick={again}>Ask something else</button>
         <span role="status">{copied}</span>

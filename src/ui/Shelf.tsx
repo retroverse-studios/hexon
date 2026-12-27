@@ -3,7 +3,7 @@ import { load } from '../core/long';
 import { read as figures, unlink, type Voice } from '../core/reading';
 import { back, inside, merge, pack, read, take, type Saved } from '../core/shelf';
 
-const day = (iso: string) => new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
+export const day = (iso: string) => new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
 
 /** The readings kept in this browser. */
 export function Shelf({ list, onList, onOpen }: { list: Saved[]; onList: (l: Saved[]) => void; onOpen: (r: Saved) => void }) {

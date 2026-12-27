@@ -6,7 +6,7 @@ It grew out of [HEXON for the Atari 2600](https://hexon-2600.retroverse.studio/)
 
 **[Sit down at the table](https://hexon.retroverse.studio/)**
 
-**Status, 2026-12-27:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Every figure and every changing line has a longer reading, in warm, funny or serious words. James Legge's translation of 1882 opens under each one. You can keep a reading in your browser, with your question and a note. [All 64 figures](https://hexon.retroverse.studio/#figures) can be browsed, with their two halves and their names in Chinese. Printing comes next.
+**Status, 2026-12-27:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Every figure and every changing line has a longer reading, in warm, funny or serious words. James Legge's translation of 1882 opens under each one. You can keep a reading in your browser, with your question and a note. [All 64 figures](https://hexon.retroverse.studio/#figures) can be browsed, with their two halves and their names in Chinese. A reading prints on one sheet of paper, with both landscapes, your question and your note.
 
 ![The 64 landscapes, in the look of ink and wash with one red](art/ink.jpg)
 

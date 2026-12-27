@@ -89,7 +89,7 @@ function One({ f, head, voice, setVoice }: { f: Figure; head: React.RefObject<HT
         <ol>{NTH.map((n, i) => <li key={n}><span>{n} line, {f.lines[i] === '1' ? 'solid' : 'broken'}</span>{said?.lines[i]}</li>)}</ol>
       </section>
       <Old key={f.number} number={f.number} changing={[]} />
-      <div className="after"><label>The words <select value={voice} onChange={(e) => setVoice(e.target.value as Voice)}><option>warm</option><option>funny</option><option>serious</option></select></label></div>
+      <div className="after"><label>The words <select value={voice} onChange={(e) => setVoice(e.target.value as Voice)}><option>warm</option><option>funny</option><option>serious</option></select></label> <button className="plain" disabled={!said} onClick={() => print()}>Print it</button></div>
       {turns}
     </article>
   );

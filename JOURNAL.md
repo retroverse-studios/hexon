@@ -37,3 +37,7 @@
 **All 64, to walk around in.** Until now you only saw the figures you threw, and with coins it could be months before the last one turned up. Now there is a page with all of them. You can ask for the ones with fire above, or a lake below. Each has a page of its own, with its name in Chinese, its halves, and everything HEXON says about it.
 
 **Four characters with two sounds.** The names in characters were looked up and then checked against the sounds HEXON already had. Sixty agreed with the computer's dictionary. The other four, 屯, 否, 解 and 噬嗑, are said differently when they are the names of figures.
+
+**On paper.** The screen shows one figure and then melts into the next. Paper cannot do that, so a printed reading puts the two side by side, with the question at the top and the changing lines below. If there is no note, there are a few ruled lines to write one on. The first try gave some readings a second sheet with nothing but those empty lines, so a reading with many changing lines goes without them.
+
+**Red comes out black.** The lines that change are red, and many printers have no red. They have a dot beside them on paper.
