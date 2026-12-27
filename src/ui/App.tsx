@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ODDS, type Line } from '../core/ask';
+import type { Line } from '../core/ask';
 import { placeOf } from '../core/figures';
 import { opening } from '../core/long';
 import { FIGURES, link, read, unlink, type Figure, type Voice } from '../core/reading';
@@ -7,6 +7,7 @@ import { put, read as shelf, type Saved } from '../core/shelf';
 import { Bars } from './Bars';
 import { Coins } from './Coins';
 import { Figures } from './Figures';
+import { Front, type Way } from './Front';
 import { Keep } from './Keep';
 import { Old } from './Old';
 import { Own } from './Own';
@@ -15,7 +16,6 @@ import { day, Shelf } from './Shelf';
 import { Stalks } from './Stalks';
 import { useLong } from './useLong';
 
-type Way = 'coins' | 'stalks' | 'own';
 const NTH = ['First', 'Second', 'Third', 'Fourth', 'Fifth', 'Top'];
 const CARTRIDGE = 'https://hexon-2600.retroverse.studio/';
 const CODE = 'https://github.com/retroverse-studios/hexon';
@@ -113,10 +113,8 @@ export function App() {
               <p><button className="plain" onClick={again}>Start again</button></p>
             </section>
           ) : (
-            <>
-              <Front question={question} ask={ask} choose={setWay} />
-              <Shelf list={list} onList={setList} onOpen={(r) => { const got = unlink(r.code)!; history.pushState(null, '', '#' + r.code); lay(got.lines, got.voice, r); }} />
-            </>
+            <Front question={question} ask={ask} choose={setWay} list={list}
+              shelf={<Shelf list={list} onList={setList} onOpen={(r) => { const got = unlink(r.code)!; history.pushState(null, '', '#' + r.code); lay(got.lines, got.voice, r); }} />} />
           )}
       </main>
       <footer>
@@ -126,39 +124,6 @@ export function App() {
       </footer>
       {reading && !place && <Paper lines={lines} voice={voice} asked={question} note={note} when={day(kept?.saved ?? new Date().toISOString())} />}
     </>
-  );
-}
-
-function Front({ question, ask, choose }: { question: string; ask: (q: string) => void; choose: (w: Way) => void }) {
-  return (
-    <section className="front">
-      <img className="wide" src="./art/ink/38.webp" width="1160" height="792" alt="An ink landscape: a red sun like a fire over a still lake, with one small boat" />
-      <div>
-        <h1>Think of a question</h1>
-        <p className="lead">Build a figure of six lines, one at a time. There are <a href="#figures">64 figures</a>, and each has a landscape. Some lines change, and turn it into another.</p>
-        <label className="asked">Your question, if you want to write it down
-          <input value={question} maxLength={140} autoComplete="off" onChange={(e) => ask(e.target.value)} />
-        </label>
-        <p className="small">It stays in this browser. Nothing is sent anywhere.</p>
-        <div className="ways">
-          <button className="go" onClick={() => choose('coins')}>Throw three coins</button>
-          <button className="go" onClick={() => choose('stalks')}>Part the yarrow stalks</button>
-          <button className="plain" onClick={() => choose('own')}>I threw my own</button>
-        </div>
-        <details>
-          <summary>What is the difference?</summary>
-          <p>Coins take a minute. The stalks are the older way, with eighteen partings, and take a good deal longer. They also have different odds. Out of sixteen lines, on average:</p>
-          <table>
-            <thead><tr><th scope="col">The line</th><th scope="col">Coins</th><th scope="col">Stalks</th></tr></thead>
-            <tbody>
-              {([[6, 'Broken, changing'], [7, 'Solid'], [8, 'Broken'], [9, 'Solid, changing']] as const).map(([l, name]) => (
-                <tr key={l}><th scope="row">{name}</th><td>{ODDS.coins[l]}</td><td>{ODDS.stalks[l]}</td></tr>
-              ))}
-            </tbody>
-          </table>
-        </details>
-      </div>
-    </section>
   );
 }
 

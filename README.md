@@ -1,12 +1,14 @@
 # HEXON
 
+![An ink landscape: thunderclouds over a mountain, a waterfall, a lake, a small red fire, bent pines and ploughed fields](public/art/card.jpg)
+
 An I Ching table for the browser. Think of a question, throw three coins or part the yarrow stalks, and build a figure of six lines, one of 64. Some lines change, and turn it into another.
 
 It grew out of [HEXON for the Atari 2600](https://hexon-2600.retroverse.studio/), which you can play now, and it is a sibling of [NUMERON](https://numeron.retroverse.studio/), [ASTRON](https://astron.retroverse.studio/) and [ARCANON](https://arcanon.retroverse.studio/).
 
 **[Sit down at the table](https://hexon.retroverse.studio/)**
 
-**Status, 2026-12-27:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Every figure and every changing line has a longer reading, in warm, funny or serious words. James Legge's translation of 1882 opens under each one. You can keep a reading in your browser, with your question and a note. [All 64 figures](https://hexon.retroverse.studio/#figures) can be browsed, with their two halves and their names in Chinese. A reading prints on one sheet of paper, with both landscapes, your question and your note.
+**Status, 2026-12-27:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Every figure and every changing line has a longer reading, in warm, funny or serious words. James Legge's translation of 1882 opens under each one. You can keep a reading in your browser, with your question and a note. [All 64 figures](https://hexon.retroverse.studio/#figures) can be browsed, with their two halves and their names in Chinese. A reading prints on one sheet of paper, with both landscapes, your question and your note. On the front page there are six lines to press, and the landscape changes with each one.
 
 ![The 64 landscapes, in the look of ink and wash with one red](art/ink.jpg)
 

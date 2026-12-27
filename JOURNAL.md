@@ -41,3 +41,9 @@
 **On paper.** The screen shows one figure and then melts into the next. Paper cannot do that, so a printed reading puts the two side by side, with the question at the top and the changing lines below. If there is no note, there are a few ruled lines to write one on. The first try gave some readings a second sheet with nothing but those empty lines, so a reading with many changing lines goes without them.
 
 **Red comes out black.** The lines that change are red, and many printers have no red. They have a dot beside them on paper.
+
+**A front page.** The front was one small painting and a form. Now there is a wide painting across the top, and it has all eight halves in it: sky, a lake, a fire, thunder, wind in the pines, a waterfall, a mountain and ploughed earth. Six were painted and this one was chosen, because its fire is on the shore. In the first one the fire floated on the lake.
+
+**Press a line.** The hard thing to explain is what it means for a line to change. So under the question there are six lines you can press. Each press turns one over, and the landscape goes with it. That took the place of a paragraph.
+
+**The paper had an edge.** The painting's paper was a little yellower than the page, so you could see where it stopped. Now its paper is made pure white and laid over the page like a transparency, and the edge has gone.

@@ -3,7 +3,7 @@
     python3 tools/paint.py [--look ink] [--seed 21] [--out art/raw] [FIGURE ...]
 
 `limn` sends the words to an image model. With no figure given it paints every
-one that is not in OUT yet. The scenes are made from the figure's two halves,
+one that is not in OUT yet. `front-a` and `front-b` are the wide ones for the front page. The scenes are made from the figure's two halves,
 with something from its words. The trials in art/trials/ used 38 and 27.
 """
 import argparse, os, subprocess, time
@@ -85,14 +85,22 @@ SCENES = {
     64: "One young fox stepping carefully across thin ice near the far bank of a wide river, its tail held high, a low red sun over the water",
 }
 
+# The front page: one view with all eight halves in it, and bare paper on the left for the words.
+FRONT = {
+    "front-a": "A very wide panorama. The whole left half is empty bare cream paper with only faint mist. On the right half a tall dark mountain with a thin waterfall falling into a calm lake, wind-bent pine trees on a rocky shore, a small red campfire burning beside the water, dark thunderclouds over the peak with one thin flash of lightning, ploughed fields low in front",
+    "front-b": "A very wide panorama seen from high up. The left half is pale empty sky and mist over still water, almost bare paper. On the right a steep mountain rising out of a lake, a river winding down from it, a large low red sun behind the mountain, storm clouds blowing in from the right, bamboo bending in the wind on the near shore, a tiny boat on the lake",
+}
+WIDE = "1792x768"
+
 def paint(scene, look, seed, out):
-    path = os.path.join(out, f"{int(scene):02d}-{look}-{seed}.png")
+    front = scene in FRONT
+    path = os.path.join(out, f"{scene if front else format(int(scene), '02d')}-{look}-{seed}.png")
     if os.path.exists(path):
         return
     t = time.time()
-    r = subprocess.run(["limn", "generate", LOOKS[look] + " " + SCENES[int(scene)] + "." + END, "-m", MODEL, "-s", SIZE, "--seed", str(seed), "-o", path],
+    r = subprocess.run(["limn", "generate", LOOKS[look] + " " + (FRONT[scene] if front else SCENES[int(scene)]) + "." + END, "-m", MODEL, "-s", WIDE if front else SIZE, "--seed", str(seed), "-o", path],
                        capture_output=True, text=True, timeout=400)
-    print(int(scene), look, seed, f"{time.time() - t:.0f} s", "" if r.returncode == 0 else "FAILED", flush=True)
+    print(scene, look, seed, f"{time.time() - t:.0f} s", "" if r.returncode == 0 else "FAILED", flush=True)
 
 
 if __name__ == "__main__":

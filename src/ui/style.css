@@ -10,7 +10,7 @@ a { color: inherit; text-underline-offset: 0.18em; }
 img { display: block; max-width: 100%; height: auto; }
 :focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
 .small { font-size: 1.08rem; color: var(--soft); }
-.bar { display: flex; flex-wrap: wrap; align-items: center; column-gap: 1.8rem; padding: 0.5rem var(--side); }
+.bar { position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; column-gap: 1.8rem; padding: 0.5rem var(--side); }
 .bar .brand { margin-right: auto; }
 .bar a { min-height: 44px; display: inline-flex; align-items: center; }
 .brand { font: 500 1.6rem/1 Alegreya, serif; letter-spacing: 0.14em; }
@@ -23,9 +23,34 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 main { padding: 0.8rem var(--side) 3rem; }
 input:not([type=range]), select { font: inherit; color: inherit; background: #fbf8f0; border: 1.500px solid var(--soft); border-radius: 4px; min-height: 46px; padding: 0.4rem 0.7rem; }
 
-.front { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2rem 3.5rem; align-items: center; }
-.front .wide { width: 100%; mix-blend-mode: multiply; }
-.front h1 { margin-bottom: 1rem; }
+/* The front */
+.front > section { padding: clamp(2.6rem, 6vw, 5rem) 0 0; }
+.front > section > h2, .front .pair h2 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); margin-bottom: 0.8rem; }
+.front .lead { max-width: 44rem; }
+.front > .hero { position: relative; padding: 2.4rem 0 0; min-height: clamp(35rem, 43vw, 50rem); }
+.hero .view { position: absolute; top: 0; left: calc(-1 * var(--side)); width: calc(100% + 2 * var(--side)); max-width: none; height: clamp(35rem, 43vw, 50rem); object-fit: cover; object-position: right bottom; mix-blend-mode: multiply; z-index: -1; }
+.hero .ask { max-width: min(33rem, 43%); }
+.hero h1 { margin-bottom: 1rem; }
+.works { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) minmax(0, 17rem); grid-template-rows: auto 1fr auto; gap: 0 2.6rem; margin-top: 1.4rem; }
+.works .lines { grid-row: 1 / -1; align-self: center; display: grid; }
+.works .lines button { min-height: 54px; display: grid; align-items: center; }
+.works .lines i { display: block; height: 1.15rem; background: var(--ink); transition: background-color 0.2s; }
+.works .lines i.broken { background: linear-gradient(90deg, currentColor 42%, #0000 0 58%, currentColor 0); }
+.works .lines button:hover i.solid { background: var(--red); } .works .lines button:hover { color: var(--red); }
+.place { grid-row: 1 / -1; position: relative; } .place img { width: 100%; }
+.place img:first-child { mix-blend-mode: multiply; }
+.place .over { position: absolute; inset: 0; opacity: 0; transition: opacity 0.6s ease; } .place .over.on { opacity: 1; }
+.what { min-height: 6.4rem; } .what h3 { font: 500 1.8rem/1.1 Alegreya, serif; margin: 0 0 0.3rem; } .what .hanzi { color: var(--red); white-space: nowrap; }
+.works dl { margin: 0; } .works dl > div { margin-bottom: 0.7rem; min-height: 4.4rem; } dt { color: var(--red); font-size: 1.08rem; } dd { margin: 0; line-height: 1.3; }
+.more-about { margin: 0; }
+.eight { list-style: none; margin: 1.8rem 0 1.6rem; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.8rem; }
+.eight a { display: block; text-decoration: none; } .eight img { width: 100%; mix-blend-mode: multiply; margin-bottom: 0.4rem; }
+.eight b { display: block; font: 500 1.4rem/1.25 Alegreya, serif; } .eight .hanzi { color: var(--red); } .eight a:hover b { text-decoration: underline; text-underline-offset: 0.18em; }
+.front > .shelf { margin-top: 0; }
+.pair { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 1.6rem 4.5rem; align-items: center; }
+.pair figure { margin: 0; } .pair figure img { width: 100%; image-rendering: pixelated; margin-bottom: 0.5rem; }
+caption { text-align: left; color: var(--soft); font-size: 1.08rem; padding-bottom: 0.3rem; }
+.book > div { columns: 2 24rem; column-gap: 4.5rem; } .book p { break-inside: avoid; }
 .asked { display: block; font-weight: 700; }
 .asked input { display: block; width: 100%; margin: 0.4rem 0 0.4rem; font-weight: 400; }
 .ways { display: flex; flex-wrap: wrap; gap: 0.7rem 1rem; align-items: center; margin: 1.2rem 0; }
@@ -125,8 +150,22 @@ textarea { font: inherit; color: inherit; background: #fbf8f0; border: 1.500px s
 footer { padding: 1.5rem var(--side) 2.5rem; font-size: 1.08rem; color: var(--soft); }
 footer p { max-width: 46rem; margin-bottom: 0.6rem; }
 
+@media (max-width: 79rem) {
+  /* Smaller, and over to the right, so the trees stay clear of the words. */
+  .hero .view { left: auto; right: calc(-1 * var(--side)); width: 85vw; height: auto; }
+}
+@media (max-width: 64rem) {
+  .works { grid-template-columns: minmax(0, 13rem) minmax(0, 1fr); grid-template-rows: none; gap: 1rem 2.4rem; }
+  .works .lines, .place { grid-row: 1; } .works > :is(.what, dl, .more-about) { grid-column: 1 / -1; } .what { min-height: 0; }
+  .works dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1.6rem; }
+}
 @media (max-width: 52rem) {
-  .front { grid-template-columns: minmax(0, 1fr); }
+  /* The painting stands above the words, with its bare side cut away. */
+  .front > .hero { padding: 0; margin: 0; min-height: 0; }
+  .hero .view { position: static; width: calc(100% + 2 * var(--side)); aspect-ratio: 1.45; margin-bottom: 1.4rem; margin-left: calc(-1 * var(--side)); }
+  .hero .ask { max-width: 34rem; }
+  .pair { grid-template-columns: minmax(0, 1fr); }
+  .eight { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.4rem 1rem; } .eight .small { display: block; line-height: 1.3; }
   .table { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; min-height: 0; }
   .so-far { width: min(100%, 11rem); margin: 0 auto; text-align: center; }
   .so-far .bars { gap: 0.4rem; } .so-far .bars i { height: 0.75rem; } .so-far p { margin: 0.5rem 0 0; }
@@ -141,6 +180,11 @@ footer p { max-width: 46rem; margin-bottom: 0.6rem; }
 
 /* On paper: a reading has a sheet of its own, and a figure's page prints as it is, without the buttons. */
 .paper { display: none; }
+@media (max-width: 34rem) {
+  .eight { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .works { grid-template-columns: minmax(0, 1fr); } .works .lines { grid-row: 2; width: min(100%, 15rem); justify-self: center; } .works .lines button { min-height: 46px; }
+  .works dl { grid-template-columns: minmax(0, 1fr); } .works dl > div { min-height: 0; }
+}
 @media print {
   @page { margin: 13mm; }
   body { background: #fff; color: #000; font-size: 11pt; line-height: 1.38; }

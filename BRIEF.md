@@ -35,6 +35,6 @@ A quiet table in a browser, on a computer or a phone. You think of a question, c
 6. Saved readings. **Built.**
 7. All 64 to browse. **Built.**
 8. Printing. **Built.**
-9. The front page.
+9. The front page. **Built.**
 
 *Open:* more than one style of painting, as ARCANON has a pack for each reader.
