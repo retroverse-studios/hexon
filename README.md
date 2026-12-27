@@ -66,4 +66,6 @@ HEXON has none of these programs' code, words or pictures. They came first.
 
 HEXON is made with the help of generative AI models, under the direction of Michael Borck. [`AI-USE.md`](AI-USE.md) says which parts, and how the work is checked.
 
-MIT licence. If you find a mistake, please [open an issue](https://github.com/retroverse-studios/hexon/issues) or send a pull request.
+The code is under the MIT licence ([`LICENSE`](LICENSE)). The book, the readings, the pictures and the documents are under CC BY-NC-SA 4.0 ([`LICENSE-DOCS`](LICENSE-DOCS)). Legge's translation is out of copyright.
+
+If you find a mistake, please [open an issue](https://github.com/retroverse-studios/hexon/issues) or send a pull request.

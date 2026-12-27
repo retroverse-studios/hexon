@@ -4,7 +4,7 @@
   "private": true,
   "description": "HEXON: an I Ching table in the browser. For fun; it predicts nothing.",
   "author": "RetroVerse Studios",
-  "license": "MIT",
+  "license": "MIT AND CC-BY-NC-SA-4.0",
   "type": "module",
   "engines": {
     "node": ">=20",
