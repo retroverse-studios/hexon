@@ -23,7 +23,7 @@ A quiet table in a browser, on a computer or a phone. You think of a question, c
 - **A longer reading,** warm, funny or serious, in place of the cartridge's short words: what the figure might have to do with a question, in plain words.
 - **Legge's own words,** in a part that opens. The scanned copy had mistakes in it, and they were cleaned up first.
 - **All 64 to browse,** with the two halves, the Chinese name and the Chinese character.
-- **Saved readings,** with the question and a note, kept in the browser, as ARCANON does. The cartridge page's files should load here too.
+- **Saved readings,** with the question and a note, kept in the browser, as ARCANON does. The cartridge page's files load here too, and these load there. **Built.**
 
 ## Order
 
@@ -32,6 +32,7 @@ A quiet table in a browser, on a computer or a phone. You think of a question, c
 3. The table: coins, stalks and your own throws. **Built.**
 4. The 64 paintings. **Done.**
 5. The longer readings. **Written.** They replace the cartridge's short words here. Legge's text opens under them. **Done.**
-6. The front page, saved readings and printing.
+6. Saved readings. **Built.**
+7. All 64 to browse, printing, and the front page.
 
 *Open:* more than one style of painting, as ARCANON has a pack for each reader.

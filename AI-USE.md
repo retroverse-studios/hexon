@@ -1,11 +1,11 @@
 # How AI was used
 
-HEXON is made with the help of generative AI models. This page says what they did, what I did, and how the work is checked. It covers the work up to 2026-12-27: a brief, the rules, the table, 64 paintings, the longer readings and Legge's text.
+HEXON is made with the help of generative AI models. This page says what they did, what I did, and how the work is checked. It covers the work up to 2026-12-27: a brief, the rules, the table, 64 paintings, the longer readings, Legge's text and saved readings.
 
 ## What generative AI models did
 
 - **The brief.** Wrote [`BRIEF.md`](BRIEF.md), from what I asked for and from the Atari cartridge.
-- **The code.** Wrote the coins, the stalks, the readings, the page and the tests.
+- **The code.** Wrote the coins, the stalks, the readings, the saved readings, the page and the tests.
 - **The words.** Wrote the 1,536 readings on this page, about 47,000 words, in [`words/`](words/). The 1,536 short ones were written for the cartridge, and appear here only if the long ones cannot be fetched. The serious ones, long and short, were compared with James Legge's translation of 1882.
 - **Legge's text.** Cleaned up the scan of his book. The words are his.
 - **The pictures.** An image model painted the 64 landscapes and the trials, from descriptions that a language model wrote. They are in [`tools/paint.py`](tools/paint.py). They look like ink and wash, and no ink was used. A language model looked at every painting and had 14 painted again.
@@ -29,7 +29,8 @@ I am not an expert on the I Ching or on web pages.
 - I check the work by using it. I do not review the code line by line; the automated checks below do that job.
 - `pnpm test` follows every way the stalks can part, to the end, and compares the odds with the old ones. It does that for 101 places where somebody might choose to part them. It checks the coins too, and compares 600 readings with the cartridge's own. It checks that every figure has a long reading in all three voices, with something for each line, and that no two are the same.
 - Another program compared the text of Legge's 64 figures with the scan, word by word, about 14,600 words. It found 54 differences. They were mistakes in the scan, except for one comma, which was ours and came out. A language model looked at pictures of twelve pages, and of the book's list of names, to settle the ones in doubt. `pnpm test` also checks that Legge and HEXON agree about all 384 lines, solid or broken.
-- A program opened the page at four sizes and used it with the mouse, by touch and with the keyboard. It built figures with the coins, the stalks and throws of its own, and looked for errors.
+- `pnpm test` saves, changes, deletes and restores readings, loads a file made by the Atari version's page, and gives the page files with mistakes in them.
+- A program opened the page at four sizes and used it with the mouse, by touch and with the keyboard. It built figures with the coins, the stalks and throws of its own, and looked for errors. It also saved readings, took a file of them to the Atari version's page and back, and watched that no question or note was sent anywhere.
 
 Mistakes may remain. If you find one, please [open an issue](https://github.com/retroverse-studios/hexon/issues) or send a pull request.
 

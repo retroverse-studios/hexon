@@ -6,11 +6,13 @@ It grew out of [HEXON for the Atari 2600](https://hexon-2600.retroverse.studio/)
 
 **[Sit down at the table](https://hexon.retroverse.studio/)**
 
-**Status, 2026-12-27:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Every figure and every changing line has a longer reading, in warm, funny or serious words. James Legge's translation of 1882 opens under each one. Saved readings come next.
+**Status, 2026-12-27:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Every figure and every changing line has a longer reading, in warm, funny or serious words. James Legge's translation of 1882 opens under each one. You can keep a reading in your browser, with your question and a note. All 64 figures to browse come next.
 
 ![The 64 landscapes, in the look of ink and wash with one red](art/ink.jpg)
 
 [`BRIEF.md`](BRIEF.md) says what is planned and [`JOURNAL.md`](JOURNAL.md) tells how it goes.
+
+A reading is private, unless you share it. What you save stays in your own browser, and no server gets it. You can save your readings to a file and load them again, and a file from the Atari version's page works here too.
 
 The coins and the stalks are fair. The I Ching is a very old Chinese book that people still use, and its meaning belongs to that tradition. It is for fun: there is no scientific evidence that it tells anybody anything, and nothing here predicts anything.
 

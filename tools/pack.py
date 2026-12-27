@@ -1,4 +1,5 @@
-"""Trims the chosen paintings and makes the page's copies: public/art/ink/NN.webp. Needs Pillow.
+"""Trims the chosen paintings and makes the page's copies: public/art/ink/NN.webp, and small ones for
+lists in public/art/small/. Needs Pillow.
 
     python3 tools/pack.py
 
@@ -11,7 +12,8 @@ from PIL import Image, ImageOps
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 picked = json.load(open(os.path.join(HERE, "art", "picked.json")))
 SIZE, small = (1160, 792), []
-os.makedirs(os.path.join(HERE, "public", "art", "ink"), exist_ok=True)
+for d in ("ink", "small"):
+    os.makedirs(os.path.join(HERE, "public", "art", d), exist_ok=True)
 for n in range(1, 65):
     path = os.path.join(HERE, "art", "raw", f"{n:02d}-ink-{picked[str(n)]}.png")
     if not os.path.exists(path):
@@ -21,6 +23,7 @@ for n in range(1, 65):
     im = im.crop((38, 26, im.width - 38, im.height - 26))
     im = ImageOps.fit(im, SIZE, Image.LANCZOS)
     im.save(os.path.join(HERE, "public", "art", "ink", f"{n:02d}.webp"), quality=80, method=6)
+    im.resize((232, 158), Image.LANCZOS).save(os.path.join(HERE, "public", "art", "small", f"{n:02d}.webp"), quality=76, method=6)
     small.append((n, im.resize((290, 198), Image.LANCZOS)))
 sheet = Image.new("RGB", (8 * 298 + 8, 8 * 206 + 8), (241, 235, 221))
 for n, im in small:

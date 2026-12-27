@@ -27,3 +27,9 @@
 **A check we did not expect.** Legge says of every line whether it is divided. All 384 agree with HEXON's figures.
 
 **Privacy.** Michael asked for it to be said clearly: a reading is private, unless you share it. The page now says why.
+
+**Somewhere to keep them.** A reading can be saved now, with the question and a note, and the front page lists them with their landscapes. The note is for later as much as for now: what it made you think of, or how things went. All of it stays in the browser.
+
+**Two shelves that talk.** The Atari version's page has saved readings of its own, and both pages keep a reading as the same seven digits. So a file saved on one loads on the other. The Atari page has no notes, and leaves them out.
+
+**Not losing the note.** It is easy to write a few lines and then press Ask something else. The page asks first. A reload does not lose them either, because the browser keeps what was typed with that page.

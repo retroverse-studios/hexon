@@ -1,0 +1,91 @@
+{
+ "kind": "hexon-2600-readings",
+ "version": 1,
+ "made": "2026-12-27T03:18:24.654Z",
+ "reports": [
+  {
+   "id": "mjlatari2",
+   "code": "7777773",
+   "asked": "",
+   "saved": "2026-12-26T09:00:00.000Z",
+   "report": {
+    "first": {
+     "at": 0,
+     "number": 1,
+     "name": "Strength",
+     "chinese": "Qian",
+     "low": 7,
+     "up": 7,
+     "halves": "Heaven above, heaven below",
+     "solid": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "words": "You have the power. Use it for something good.",
+     "moving": []
+    },
+    "lines": [],
+    "then": null
+   }
+  },
+  {
+   "id": "mjlatari1",
+   "code": "8777672",
+   "asked": "Shall I plant the beans now?",
+   "saved": "2026-12-25T09:00:00.000Z",
+   "report": {
+    "first": {
+     "at": 49,
+     "number": 50,
+     "name": "The cooking pot",
+     "chinese": "Ding",
+     "low": 6,
+     "up": 5,
+     "halves": "Fire above, wind below",
+     "solid": [
+      false,
+      true,
+      true,
+      true,
+      false,
+      true
+     ],
+     "words": "Dinner for everyone. Stand back, you.",
+     "moving": [
+      4
+     ]
+    },
+    "lines": [
+     {
+      "line": 5,
+      "from": "broken, turning solid",
+      "words": "Gold handles, for beans."
+     }
+    ],
+    "then": {
+     "at": 43,
+     "number": 44,
+     "name": "A chance meeting",
+     "chinese": "Gou",
+     "low": 6,
+     "up": 7,
+     "halves": "Heaven above, wind below",
+     "solid": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "words": "A stranger. Nice teeth. Many teeth.",
+     "moving": []
+    }
+   }
+  }
+ ]
+}
