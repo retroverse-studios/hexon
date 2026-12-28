@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { ODDS } from '../core/ask';
 import { HALVES, withHalves } from '../core/figures';
 import type { Saved } from '../core/shelf';
@@ -14,6 +15,8 @@ const WHAT: Record<string, string> = {
 export function Front({ question, ask, choose, list, shelf }: {
   question: string; ask: (q: string) => void; choose: (w: Way) => void; list: readonly Saved[]; shelf: React.ReactNode;
 }) {
+  // Where the shelf goes is settled when the page opens. If it moved when the last reading was deleted, Undo would go with it.
+  const [had] = useState(list.length > 0);
   return (
     <div className="front">
       <section className="hero">
@@ -33,7 +36,7 @@ export function Front({ question, ask, choose, list, shelf }: {
         </div>
       </section>
 
-      {list.length > 0 && shelf}
+      {had && shelf}
 
       <Turn />
 
@@ -109,7 +112,7 @@ export function Front({ question, ask, choose, list, shelf }: {
         <p className="lead">There is no account and nothing to pay. You can save a reading in this browser with a note, print it on one sheet, or copy a link to it. The link has the six lines in it, and never your question or your note.</p>
       </section>
 
-      {list.length === 0 && shelf}
+      {!had && shelf}
     </div>
   );
 }
