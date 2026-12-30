@@ -27,7 +27,7 @@ export function Front({ question, ask, choose, list, shelf }: {
           <label className="asked">Your question, if you want to write it down
             <input value={question} maxLength={140} autoComplete="off" onChange={(e) => ask(e.target.value)} />
           </label>
-          <p className="small">It stays in this browser. Nothing is sent anywhere.</p>
+          <p className="small">Your question stays in this browser. The answer is for fun, and predicts nothing.</p>
           <div className="ways">
             <button className="go" onClick={() => choose('coins')}>Throw three coins</button>
             <button className="go" onClick={() => choose('stalks')}>Part the yarrow stalks</button>
@@ -105,6 +105,12 @@ export function Front({ question, ask, choose, list, shelf }: {
           <img src="./art/atari.png" width="640" height="340" alt="The Atari screen: a yellow sun in a red sky over green trees, six yellow lines, and the words fire above, wind below" loading="lazy" />
           <figcaption className="small">The cooking pot on the Atari.</figcaption>
         </figure>
+      </section>
+
+      <section>
+        <h2>What this is</h2>
+        <p className="lead"><strong>It is for fun.</strong> There is no scientific evidence that the I Ching can tell you about yourself or your future. Nothing here predicts anything, and none of it is advice.</p>
+        <p className="lead">The coins and the stalks are fair, and nobody chooses the lines for you. The meanings belong to a very old book, and it can still be a good way to stop and think.</p>
       </section>
 
       <section>

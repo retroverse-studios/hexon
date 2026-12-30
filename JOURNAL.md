@@ -51,3 +51,5 @@
 **A book.** Michael asked if the pictures and their meanings could be a PDF for people to download. The first layout had the painting at the top of an upright page and the words squeezed in below, and 35 of the 64 ran on to a second page. The paintings are almost exactly the shape of a sheet of A4 on its side. So the book lies on its side now, with a painting filling each left page and its words facing it. The opening pages show how to use three coins, or fifty barbecue skewers, so the book works with no computer.
 
 **2026-12-28, a small repair.** Deleting the only saved reading moved the list to the bottom of the front page, and the Undo button was lost on the way. The list now stays where it was when the page opened. It was found while the same list was being built for ESPERON.
+
+**2026-12-30, for fun.** Michael asked for it to be plain, in every Fortune Machine, that this is for fun, and to say it in the same way in all of them. Here it was only in small print at the foot. The front page has a part called "What this is" now, and the line under the question says it too.
