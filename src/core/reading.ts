@@ -1,7 +1,7 @@
 import words from './words.json';
 import type { Line } from './ask';
+import { mood, MOODS, voiced, type Voice } from './voices';
 
-export type Voice = 'warm' | 'funny' | 'serious';
 export type Figure = (typeof words.figures)[number];
 export const FIGURES: readonly Figure[] = words.figures;
 
@@ -17,10 +17,11 @@ export function read(lines: readonly Line[]): Reading {
   return { now: byLines.get(key(lines, false))!, next: changing.length ? byLines.get(key(lines, true))! : null, changing };
 }
 
-/** The link the cartridge's QR code carries: six lines, and whose words. */
-const VOICES: Voice[] = ['warm', 'funny', 'serious'];
-export const link = (lines: readonly Line[], voice: Voice) => lines.join('') + (VOICES.indexOf(voice) + 1);
+/** The link the cartridge's QR code carries: six lines, and whose words. The voices that the cartridge has not got are named after it. */
+export const link = (lines: readonly Line[], voice: Voice) => lines.join('') + (MOODS.indexOf(mood(voice)) + 1) + (mood(voice) === voice ? '' : '-' + voice);
 export function unlink(text: string): { lines: Line[]; voice: Voice } | null {
-  const m = /^#?([6-9]{6})([1-3])$/.exec(text);
-  return m && { lines: [...m[1]!].map(Number) as Line[], voice: VOICES[Number(m[2]) - 1]! };
+  const m = /^#?([6-9]{6})([1-3])(?:-([a-z]+))?$/.exec(text), voice = m && (m[3] ?? MOODS[Number(m[2]) - 1]!);
+  if (!m || !voiced(voice)) return null;
+  const lines = [...m[1]!].map(Number) as Line[];
+  return link(lines, voice) === text.replace('#', '') ? { lines, voice } : null;
 }

@@ -1,0 +1,64 @@
+1: You're as strong as an ox today, dear. Who could you help with it? | You've got a big push coming. Eat a proper breakfast.
+2: You needn't be in charge, love. You be the one they lean on. | Something soft to land on, dear. Put your feet up.
+3: It's always a muddle to begin with. You should have seen my first cake. | You're starting something. You'll drop a few stitches.
+4: You don't know yet, and there's no shame in it. Ask nicely, once. | You'll be learning again. Take a pencil.
+5: It'll come when it comes, dear. Have you had your lunch? | There's a bit of a wait. Take your knitting.
+6: You may be right, love. Your grandfather was often right. He ate in the shed. | There's a squabble coming. Get somebody sensible to sit in.
+7: You can't do all that by yourself. Let's make a list of people. | It's a big job, dear. I'll do the sandwiches.
+8: They're all in the front room. Go in before the cake's gone. | They're all coming over. Be first, and help with the chairs.
+9: All those clouds, and my washing's still dry. Do a little job. | It's only a small thing holding you back. Let it, dear.
+10: That's a tiger, love. Say sorry and step off slowly. | There's a tiger coming to tea. Best manners.
+11: Isn't this nice? Everybody's getting on. Don't say anything. | It's going to be lovely. Keep it lovely.
+12: Nobody's answering, dear. It isn't you. Have some soup. | It may go a bit quiet. You're still my favourite.
+13: What nice friends you've got. And all out in the garden! | You'll want company for this. They're only waiting to be asked.
+14: You've got so much, dear. Who could do with a bag of it? | There's more coming. I'll find some tubs with lids.
+15: You never said! I had to hear it from the postman! | Less talk, and more done. That's how I was raised.
+16: You're cheerful today. Go on, I'll move the table, and we'll dance. | You're perking up. Start something while it lasts.
+17: Follow the kind one, dear, not the noisy one. | Let somebody else drive. You have a little nap.
+18: Something's gone off in that jar. I think it's from last Christmas. | There's a clean-out coming. Have a think before you start.
+19: There's something good coming up the path. Brush your hair. | It's nearly here! Put the kettle on.
+20: Just look, dear. Hands behind your back. | Come and sit by the window with me, and we'll watch.
+21: There's a bit stuck, love. Have a good bite. | It's getting in a tangle. Fetch my sharp scissors.
+22: Don't you look smart! Have you got a vest on under it? | They're dressing it up nicely. It's what's inside, dear.
+23: It's coming down, love. Come in here with me and let it. | It won't mend this time. Put it down, dear.
+24: The worst is over. Look, it's light until five. | It's on its way back. Don't go running to meet it.
+25: You needn't put on a voice for me. I knew you in nappies. | You can stop pretending, dear. I always knew.
+26: You've put by such a lot, dear. Well done. | You're filling up nicely. Don't spend it on shoes.
+27: Have you eaten? And have you been speaking nicely? | Somebody'll need feeding soon. It might be you.
+28: That shelf's going, dear. Come out from under it. | It's too much for you. Let me take a bag.
+29: It's deep, love, and it goes on a bit. Keep kicking. | There's a deep bit. You had your badge, remember.
+30: You do shine, dear. Are you getting enough sleep? | It's getting brighter. Look after it, like you would a cow.
+31: You like them! Your ears have gone red. | You're going to be fond of something. Leave room on the sofa.
+32: Fifty-one years, dear. It was mostly cups of tea. | This one might last. Be nice on the boring days.
+33: You can go home now, love. I'll say you had a headache. | It'll be time to go soon. Go while you're still enjoying it.
+34: You're so strong! Mind my ornaments. | You're getting stronger. Watch your elbows.
+35: The sun's out, and it's on you. Have you got a hat? | It's your turn, dear. Say thank you to everyone after.
+36: It's dark, love, but you've still got your little light on. | It'll be gloomy for a bit. I'll leave the landing light.
+37: This is what it's all for. Sit down. It's getting cold. | You come home, dear. There's a plate in the oven.
+38: You two! You don't have to agree. You do have to share. | They'll say one thing and you'll say another. Have a bun.
+39: It's too steep, dear. We'll go round by the shops. | It'll be a hard bit. Take somebody's arm.
+40: There, it's all over. Drop those shoulders. | It's coming undone. Don't pick at it.
+41: You don't need all that, love. Two bowls and two spoons. | You'll have less, and you'll hardly notice. I didn't.
+42: It's all growing! Get on and do the big thing, dear. | There'll be more than enough. Take some next door.
+43: Say it, dear. Out loud. Nicely. | You'll have to tell them. Start with your own bit.
+44: Very charming, I'm sure. Where did I put my purse? | Somebody new's coming. Have a good look at them.
+45: The whole family's here! Who's got the folding chairs? | There'll be a houseful. I'll hide the good plates.
+46: You've grown! Stand against the door, and I'll get a pencil. | You're getting there, love. An inch is an inch.
+47: You're worn out, dear. Don't talk. Just sit. | It'll be a tight month. We'll laugh anyway.
+48: They moved the shops, but the old tap still works. | There's good in there, dear. You have to let the bucket right down.
+49: You've grown out of it, love. Let's get you a new one. | There's a big change coming. Pick a nice day for it.
+50: It's ready! Sit, sit, all of you. There's plenty. | It's on the stove. Stop lifting the lid.
+51: Ooh, that made me jump! And you never spilled a drop. | There'll be a bang, dear. It's only noise.
+52: Just sit with me. We needn't say anything. | It's going quiet. I do like a bit of quiet.
+53: One foot, then the other one. That's how you learned the first time. | It'll come, dear. Trees don't rush.
+54: You're not the bride, love. You still look lovely. | It may be the side door. I always use the side door.
+55: Look at that! Everybody here, and the sun out. Remember this one. | It's nearly perfect. Don't spoil it by looking at the clock.
+56: You're in somebody else's house, dear. Strip the bed. | You're going away! Have you got a clean vest?
+57: Say it softly, dear. Then say it softly tomorrow. | Gently does it. And then gently again.
+58: I do love to hear you two laughing. | It's getting jollier. Ring your sister.
+59: The ice is off the pond! Let's all have a sing. | It's thawing, love. So are they.
+60: One biscuit. All right, two. And then the tin goes away. | You'll need to say no to something. Say it with a smile.
+61: You mean it, dear. Even the pig next door could tell. | It's showing in your face, love. It's a nice face.
+62: Just the little jobs today. Sew that button on. | No big plans this week, dear. We'll do the drawers.
+63: You did it! Now don't leave it out on the lawn. | Nearly done. That's when I always drop the dish.
+64: You're so nearly there. Hold the rail, dear. | It isn't finished, love. Nor's my jumper. Isn't it nice?

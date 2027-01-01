@@ -42,6 +42,12 @@ describe('the shelf', () => {
     expect(merge(other, file)).toEqual({ added: 2, had: 0, bad: 0 });
     expect(read(other)).toEqual(read(b));
   });
+  it('puts a voice that the cartridge has not got beside the code in a file, and takes it back', async () => {
+    const b = box(), other = box(); put(b, { id: null, code: '8777673-pirate', asked: 'Beans?', note: '' });
+    const file = pack(read(b), { pirate: await load('pirate') }), [r] = JSON.parse(file).reports;
+    expect([r.code, r.teller]).toEqual(['8777673', 'pirate']); expect(r.report.now.says).toContain('\n');
+    merge(other, file); expect(read(other)).toEqual(read(b)); expect(pack(read(b), {})).toContain('"says"');
+  });
   it('leaves out what is not a reading', () => {
     const b = box(), ok = { id: 'y', code: ONE, asked: 5, note: 'n'.repeat(NOTE + 9), saved: 'never', extra: '<b>' };
     const reports = [ok, null, 7, {}, { id: 5, code: ONE }, { id: '', code: ONE }, { id: 'a', code: '#' + ONE }, { id: 'b', code: '1234561' }, { id: 'c', code: ONE + '\n' }, { id: 'd', code: '8777674' }];

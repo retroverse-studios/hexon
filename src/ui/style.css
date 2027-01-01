@@ -98,6 +98,7 @@ td { font-variant-numeric: tabular-nums; }
 .scroll img { width: 100%; mix-blend-mode: multiply; }
 .scroll .over { position: absolute; inset: 0; opacity: 0; mix-blend-mode: normal; transition: opacity 2.8s ease; }
 .scroll .over.on { opacity: 1; }
+.who { margin: 1.2rem 0 0.4rem; } .who label { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.8rem; }
 .says { display: grid; grid-template-columns: minmax(0, 13rem) minmax(0, 1fr); gap: 1.6rem 3.5rem; align-items: start; }
 .says .bars { margin-top: 0.8rem; }
 h1[tabindex="-1"] { outline: none; }
@@ -189,7 +190,7 @@ footer p { max-width: 46rem; margin-bottom: 0.6rem; }
 @media print {
   @page { margin: 13mm; }
   body { background: #fff; color: #000; font-size: 11pt; line-height: 1.38; }
-  .bar, footer, .turns, .after, .pickers, .shelf, .old:not([open]), .old summary { display: none; }
+  .bar, footer, .turns, .who, .after, .pickers, .shelf, .old:not([open]), .old summary { display: none; }
   body:has(.paper) main { display: none; }
   main { padding: 0; }
   h1 { font-size: 22pt; } h2 { font-size: 14pt; break-after: avoid; }

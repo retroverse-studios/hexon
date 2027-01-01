@@ -1,0 +1,64 @@
+1: Ye've wind enough for three ships, captain. Mind where ye point it. | There's a great wind comin'. Have a course ready for it.
+2: Ye be the harbour today. Every ship needs one. | Soft sand ahead. Let it hold the keel for ye.
+3: The anchor's stuck, the sail's on backwards, and we've not left yet. | A new voyage. It'll be a shambles till about Thursday.
+4: Ye don't know port from starboard yet. Ask once, and mind the answer. | Ye'll be cabin boy again soon. Best job aboard for learnin'.
+5: The tide be out. Shoutin' at it won't help. Have a biscuit. | A long wait at anchor. Lay in some cheese.
+6: Ye may well be right. Ye're also about to be very wet. | There's a row brewin' in the galley. Find somebody fair to settle it.
+7: This be a job for a whole crew and one steady captain. | A big haul's comin'. Count yer hands before ye lift.
+8: The crew's gatherin' round the barrel. Get in before the seats go. | The ships be drawin' together. Don't be the last to drop anchor.
+9: Big black clouds, and not one drop. Mend a sail while ye wait. | A little rope's about to hold a big ship. Let it.
+10: That be a tiger, and that be its tail, and that be yer boot. | Tiger on the gangplank. Hat off, and speak nicely.
+11: Flat sea, fair wind, and nobody's fightin'. Savour it. | It's calmin' down lovely. Keep her trimmed.
+12: Nothin' in, nothin' out. The harbour chain be up. | The port's closin'. It ain't yer singin', for once.
+13: Good shipmates, and all up on deck where we can see 'em. | Ye'll want company for this. Ask 'em in broad daylight.
+14: The hold's full to the hatches. Try not to gloat. | More treasure's on its way. Work out who gets a share.
+15: Ye sank four ships and said it was the weather. Classy. | Less boastin' ahead, and more gettin' done.
+16: There's drummin' on deck, and even the cook's dancin'. | The crew's cheerin' up. Good time to set sail.
+17: Follow the one with the chart, not the one with the hat. | Somebody else takes the wheel next. Pick 'em well.
+18: Somethin' at the bottom of the barrel's gone bad, and it's been there a while. | There's scrubbin' ahead. Look at it before ye start, and after.
+19: A good sail on the horizon, and she's makin' for us. | It's comin' alongside. Put a clean shirt on.
+20: Up the crow's nest with ye, and just look. Touch nothin'. | Time to climb the mast and see where we've got to.
+21: There's a bit o' gristle in this. Bite down hard. | The rope's gettin' knotted. Get yer good knife.
+22: Fresh paint and a new figurehead. She's still the same boat. | Ye're bein' polished up. Very nice. Now, does she float?
+23: The planks be comin' off one by one. Don't stand there holdin' 'em. | She's breakin' up. Let her, and save the biscuits.
+24: The tide's turned. Ye can feel it in the floor. | Here it comes round again, regular as a tide.
+25: No tricks, no false flag. Just sail in and say good mornin'. | Time to haul down the false colours. Ye never suited 'em.
+26: All that powder, kept dry and kept below. Good captain. | Ye're takin' on stores. Sail when she's full.
+27: Mind what goes in yer mouth, and mind what comes out o' it. | Who's feedin' who on this ship? Ye'll find out at supper.
+28: That mast be bendin' like a banana. Move now. | We're loadin' too heavy in the middle. Look for the boats.
+29: Deep water, and then, to make a change, deep water. Keep swimmin'. | It gets deep up ahead. Be like the water, and keep goin'.
+30: A fine big lantern ye are. Who's fetchin' the oil? | It's gettin' brighter. Look after the flame, as ye would the ship's goat.
+31: Ye fancy it. Yer compass has gone all funny. | Somethin's goin' to pull at ye. Leave room in the boat.
+32: She lasts because she moves. Tied up, she'd only rot. | This one might go the distance. Look after her on the dull days.
+33: Slip away while the wind's good. It ain't runnin'. It's sailin'. | There'll be a time to go. Go before they fire.
+34: Ye could lift the whole ship. Please don't. | More muscle's comin'. Mind yer horns in the riggin'.
+35: Sun's up over the yardarm, and it's shinin' right on ye. | Yer turn in the sun. Say who helped ye get there.
+36: Lights out on deck, captain. Keep one lit below. | It's goin' dark. Cover the lantern, but don't blow it out.
+37: A tight ship runs on plain words and hot suppers. | We're bound for home port. See that the stove's lit.
+38: Ye want north and they want south, and it's one boat. Start with small things. | Two captains ahead. They might both have a point.
+39: Rocks in front and deep water behind. Go round, and take a friend. | Rough goin' soon. No shame in the long way.
+40: The storm's broke. Put the buckets down. | That knot's workin' loose by itself. Hands off.
+41: Throw some over the side. Not the cook. | We're travellin' lighter from here. Ye'll not miss it.
+42: Wind in every sail! Get on and do the big thing now. | There's more comin' aboard. Pass some along the deck.
+43: Stand on a barrel and say it plain. Leave the cutlass off. | Ye'll have to speak up soon. Own up to yer own part first.
+44: A charmin' stranger on the dock. Count yer buttons. | Somebody turns up. Look at the teeth before ye sign anythin'.
+45: All hands be on deck. What was it ye wanted to say? | The crews be gatherin'. Keep the buckets handy, just in case.
+46: Up the riggin', one hand and then the other. | Ye're climbin'. Don't look for the top. Look for the next rope.
+47: The water barrel's dry and nobody wants a speech. Keep yer chin up. | It'll be a tight squeeze. Breathe in, and say little.
+48: Ports come and go. The well's still there, and it's still sweet. | There's fresh water down deep. Bring rope, and then more rope.
+49: Time to change the flag. Pick yer day, and mean it. | There's a big change comin'. Not before breakfast, though.
+50: There's stew for everybody, and it smells like a good day. | Somethin's cookin'. Keep the fire steady and the cook happy.
+51: BOOM! Ye never spilled a drop. I'm proud o' ye. | A loud bang's comin'. Two hands on the mug.
+52: Dead calm. Sit on the deck, and do nothin', and do it well. | It's goin' quiet. Let it. Don't get the accordion.
+53: One plank, then the next plank. That's how ye build a ship. | It comes slow. So do turtles, and they get there.
+54: Ye're not first mate on this one. Don't go rattlin' the cabin door. | Ye may be comin' aboard by the kitchen hatch. It's still aboard.
+55: The sun's right overhead, and every sail's full. Look at it! | It's nearly at the top. Enjoy the top. It ain't wide.
+56: Ye're a guest in this port. Wipe yer boots. | Ye're off somewhere strange. Pack light, and be civil.
+57: A soft breeze, and it goes through every crack in the hull. | Go gentle, and go often. It beats cannon.
+58: Singin', grog and good company! Budge up. | It's gettin' merrier. Tell somebody the one about the octopus.
+59: The ice is breakin' up, and we can float. Everybody sing! | What was stuck hard is goin' soft. Get the oars out.
+60: One more biscuit, and then the lid goes on. | There's a line comin'. Draw it yerself, before the cook does.
+61: Ye mean it. Even the fish can tell, and fish don't listen. | What's really in yer chest is about to be opened.
+62: Small jobs today. Fly low, like a gull with sense. | No grand voyages just now. Darn a sock.
+63: We're across! Now pump the bilge, or we'll be across and under. | Nearly in port. That's when they hit the harbour wall.
+64: One boat length to go, and ye're already wavin'. Watch the step. | It ain't the end. It's a good place to look at the map.

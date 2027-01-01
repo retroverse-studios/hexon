@@ -1,12 +1,13 @@
 /**
  * The saved readings. They are kept in this browser's own storage and nowhere
- * else. One is its seven digits, the question and a note: the words are looked
+ * else. One is the code in its link, the question and a note: the words are looked
  * up again each time. A file of them has the words written out too, so that it
  * can be read without this page. The Atari cartridge's page makes the same kind
  * of file, so its readings can be loaded here, and these there.
  */
 import type { Long } from './long';
-import { read as figures, unlink, type Voice } from './reading';
+import { link, read as figures, unlink } from './reading';
+import { mood, voiced, type Voice } from './voices';
 
 export interface Saved { id: string; code: string; asked: string; note: string; saved: string }
 export type Box = Pick<Storage, 'getItem' | 'setItem'>;
@@ -16,9 +17,11 @@ const text = (v: unknown, most: number) => (typeof v === 'string' ? v.trim().sli
 /** Anything might be in a file, or in the storage: keep only what is a reading. */
 function clean(v: unknown): Saved | null {
   const r = v as Record<string, unknown> | null;
-  if (!r || typeof r !== 'object' || typeof r['id'] !== 'string' || !r['id'] || typeof r['code'] !== 'string' || !/^\d{7}$/.test(r['code']) || !unlink(r['code'])) return null;
+  if (!r || typeof r !== 'object' || typeof r['id'] !== 'string' || !r['id'] || typeof r['code'] !== 'string' || !/^\d{7}(-[a-z]+)?$/.test(r['code']) || !unlink(r['code'])) return null;
+  // In a file, a voice that the cartridge has not got is beside the code, so that the cartridge's page can read the code.
+  const told = voiced(r['teller']) && /^\d{7}$/.test(r['code']) ? link(unlink(r['code'])!.lines, r['teller']) : r['code'];
   const at = typeof r['saved'] === 'string' ? Date.parse(r['saved']) : NaN;
-  return { id: r['id'].slice(0, 40), code: r['code'], asked: text(r['asked'], ASKED), note: text(r['note'], NOTE), saved: new Date(isNaN(at) ? Date.now() : at).toISOString() };
+  return { id: r['id'].slice(0, 40), code: told, asked: text(r['asked'], ASKED), note: text(r['note'], NOTE), saved: new Date(isNaN(at) ? Date.now() : at).toISOString() };
 }
 
 /** The newest first. */
@@ -59,9 +62,9 @@ export function inside(code: string): string {
 export function pack(list: Saved[], long: Partial<Record<Voice, Long[]>>): string {
   const reports = list.map((r) => {
     const { lines, voice } = unlink(r.code)!, { now, next, changing } = figures(lines);
-    const of = (f: typeof now): Long => long[voice]?.[f.number - 1] ?? f.says[voice];
+    const of = (f: typeof now): Long => long[voice]?.[f.number - 1] ?? f.says[mood(voice)];
     return {
-      ...r,
+      ...r, code: r.code.slice(0, 7), ...(mood(voice) !== voice && { teller: voice }),
       report: {
         words: voice,
         now: { figure: `${now.number}. ${now.name}`, says: of(now).now },

@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { load } from '../core/long';
-import { read as figures, unlink, type Voice } from '../core/reading';
+import { read as figures, unlink } from '../core/reading';
+import type { Voice } from '../core/voices';
 import { back, inside, merge, pack, read, take, type Saved } from '../core/shelf';
 
 export const day = (iso: string) => new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });

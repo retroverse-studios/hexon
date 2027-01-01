@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { half, HALVES, withHalves } from '../core/figures';
 import { opening } from '../core/long';
-import { FIGURES, type Figure, type Voice } from '../core/reading';
+import { FIGURES, type Figure } from '../core/reading';
+import type { Voice } from '../core/voices';
 import { Bars } from './Bars';
 import { Old } from './Old';
 import { useLong } from './useLong';
+import { Who } from './Who';
 
 const NTH = ['First', 'Second', 'Third', 'Fourth', 'Fifth', 'Top'];
 const file = (f: Figure) => String(f.number).padStart(2, '0');
@@ -72,6 +74,7 @@ function One({ f, head, voice, setVoice }: { f: Figure; head: React.RefObject<HT
     <article className="reading one">
       {turns}
       <div className="scroll" key={f.number}><img src={`./art/ink/${file(f)}.webp`} width="1160" height="792" alt={`Ink landscape for ${f.name}: ${f.above.toLowerCase()} above, ${f.below.toLowerCase()} below`} /></div>
+      <Who voice={voice} setVoice={setVoice} />
       <div className="says" aria-busy={!said}>
         <Bars lines={still(f)} />
         <div>
@@ -89,7 +92,7 @@ function One({ f, head, voice, setVoice }: { f: Figure; head: React.RefObject<HT
         <ol>{NTH.map((n, i) => <li key={n}><span>{n} line, {f.lines[i] === '1' ? 'solid' : 'broken'}</span>{said?.lines[i]}</li>)}</ol>
       </section>
       <Old key={f.number} number={f.number} changing={[]} />
-      <div className="after"><label>The words <select value={voice} onChange={(e) => setVoice(e.target.value as Voice)}><option>warm</option><option>funny</option><option>serious</option></select></label> <button className="plain" disabled={!said} onClick={() => print()}>Print it</button></div>
+      <div className="after"><button className="plain" disabled={!said} onClick={() => print()}>Print it</button></div>
       {turns}
     </article>
   );

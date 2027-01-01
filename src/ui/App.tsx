@@ -2,8 +2,9 @@ import { useEffect, useRef, useState } from 'react';
 import type { Line } from '../core/ask';
 import { placeOf } from '../core/figures';
 import { opening } from '../core/long';
-import { FIGURES, link, read, unlink, type Figure, type Voice } from '../core/reading';
+import { FIGURES, link, read, unlink, type Figure } from '../core/reading';
 import { put, read as shelf, type Saved } from '../core/shelf';
+import { voiced, type Voice } from '../core/voices';
 import { Bars } from './Bars';
 import { Coins } from './Coins';
 import { Figures } from './Figures';
@@ -15,6 +16,7 @@ import { Paper } from './Paper';
 import { day, Shelf } from './Shelf';
 import { Stalks } from './Stalks';
 import { useLong } from './useLong';
+import { Who } from './Who';
 
 const NTH = ['First', 'Second', 'Third', 'Fourth', 'Fifth', 'Top'];
 const CARTRIDGE = 'https://hexon-2600.retroverse.studio/';
@@ -24,13 +26,16 @@ const picture = (f: Figure) => `./art/ink/${String(f.number).padStart(2, '0')}.w
 const TITLE = document.title;
 type Draft = { id: string | null; asked: string; note: string };
 /** A browser may refuse to say what it has stored. */
+/** Who told the last one that was chosen here. A friend's link does not change it. */
+const VOICE = 'hexon-voice', teller = (): Voice => { try { const v = localStorage.getItem(VOICE); return voiced(v) ? v : 'warm'; } catch { return 'warm'; } };
 const stored = (): Saved[] => { try { return shelf(localStorage); } catch { return []; } };
 
 export function App() {
   const [way, setWay] = useState<Way | null>(null);
   const [question, ask] = useState('');
   const [lines, setLines] = useState<Line[]>([]);
-  const [voice, setVoice] = useState<Voice>('warm');
+  const [voice, hear] = useState<Voice>(teller);
+  const setVoice = (v: Voice) => { hear(v); try { localStorage.setItem(VOICE, v); } catch { /* then it is for this visit only */ } };
   const [reading, setReading] = useState(false);
   const [place, setPlace] = useState(() => placeOf(location.hash));
   const [list, setList] = useState(stored);
@@ -69,7 +74,7 @@ export function App() {
 
   const lay = (l: Line[], v: Voice, mine: Saved | null) => {
     clear();
-    setLines(l); setVoice(v); setKept(mine); ask(mine?.asked ?? ''); setNote(mine?.note ?? ''); setReading(true);
+    setLines(l); hear(v); setKept(mine); ask(mine?.asked ?? ''); setNote(mine?.note ?? ''); setReading(true);
   };
   const leave = () => { history[place ? 'pushState' : 'replaceState'](null, '', location.pathname); setPlace(null); clear(); };
   // Going on to another question, or to the front, does not drop a note without asking.
@@ -146,6 +151,7 @@ function Reading({ head, lines, voice, setVoice, question, again, children }: {
         <img src={picture(now)} width="1160" height="792" alt={`Ink landscape for ${now.name}: ${now.above.toLowerCase()} above, ${now.below.toLowerCase()} below`} />
         {next && <img className={'over' + (turned ? ' on' : '')} src={picture(next)} width="1160" height="792" alt={turned ? `Ink landscape for ${next.name}: ${next.above.toLowerCase()} above, ${next.below.toLowerCase()} below` : ''} />}
       </div>
+      <Who voice={voice} setVoice={setVoice} />
       <div className="says" aria-busy={!said}>
         <Bars lines={lines} turned={turned} />
         <div>
@@ -167,7 +173,6 @@ function Reading({ head, lines, voice, setVoice, question, again, children }: {
       <Old key={f.number} number={f.number} changing={turned ? [] : changing} />
       {children}
       <div className="after">
-        <label>The words <select value={voice} onChange={(e) => setVoice(e.target.value as Voice)}><option>warm</option><option>funny</option><option>serious</option></select></label>
         <button className="plain" disabled={!said} onClick={() => print()}>Print it</button>
         <button className="plain" onClick={copy}>Copy a link to this</button>
         <button className="plain" onClick={again}>Ask something else</button>

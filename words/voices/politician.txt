@@ -1,0 +1,64 @@
+1: You have a mandate. Do try to do something useful with it. | Real power is coming. Decide what it is for. I never did.
+2: You do not have to lead. Somebody has to be the country. | Softer ground ahead. Nobody has to win this bit.
+3: There are teething problems. We have ordered more teeth. | A bold new start, in a room with no chairs.
+4: You do not know, and you have said so. I am quite shaken. | You will be new again. Ask questions. I only ever took them.
+5: We are waiting for the river to go down. Meanwhile, sandwiches. | There will be a delay. We take waiting very seriously.
+6: You may be right. Is it worth a six-month inquiry? | A dispute is coming. Find a judge that neither of you went to school with.
+7: This takes many people and one calm leader. I am busy. | A major programme. Get the volunteers before the poster.
+8: People are coming together. Get there before the photograph. | We are stronger together. I had that on a mug.
+9: Plenty of cloud, and no delivery. Do one small thing well. | A minor amendment is about to stop a very large bill.
+10: We are standing on a tiger's tail. Our tone is respectful. | There is a tiger on the committee. Be extremely polite.
+11: Peace and good order. I was as surprised as anybody. | Things are getting better. I will not take questions.
+12: Talks have broken down. It is not a comment on you. | The doors are closing. Keep your principles somewhere dry.
+13: Good people, meeting in the open. No back rooms. I felt lost. | You will need allies. Ask them in daylight.
+14: There is a healthy surplus. Hide nothing. Share some. | More revenue is expected. Who needs it most?
+15: You did it, and you did not hold a press conference? | Fewer announcements, and more things actually happening.
+16: The crowd is happy! There is a band! | The public mood is lifting. Launch it now.
+17: Follow the one who is right. I know. It feels unnatural. | Somebody else will lead. Read their leaflet first.
+18: It went bad under the last lot. It may have been us. | There is a mess to clear up. Plan before, and check after.
+19: Good news is coming up the path. Straighten the rosette. | It is getting closer. Stand near the door.
+20: A listening exercise, without any talking. Remarkable. | Take the long view. There are stairs.
+21: There is an obstacle. We have formed a jaw. | A difficult issue. Deal with it once, and cleanly.
+22: The new logo is lovely. I have asked what it is for. | A fresh coat of paint. The roof is a separate budget.
+23: The whole thing is coming down. Do not stand there and brief. | It is collapsing. Step back, and do not blame the bricks.
+24: We have turned the corner. This time there was a corner. | It is coming round again. Things do. I did.
+25: No spin. Just what happened. It is very quiet in here. | We can stop pretending. I will need a minute.
+26: Reserves are strong. Please do not tell the treasury. | You are building up a war chest. Call it a rainy day.
+27: Watch what you swallow, and watch what you say. | A question for the whole nation: who is making lunch?
+28: The structure is under strain. I suggest we hold this outside. | It is being overloaded. Have an exit strategy.
+29: We are in deep water, with more deep water to follow. | Choppy waters ahead. Keep going, and keep your word.
+30: A shining example. And who is paying for the electricity? | A brighter future. I have said it before, but look.
+31: There is a natural alliance here. You have gone red. | You will be drawn to something. Keep an open door.
+32: A lasting settlement. It bends, so it holds. | This one could run for years. Mostly on ordinary days.
+33: Resign while it is still your idea. | There will be a time to step down. Be early. Be gracious.
+34: We have a very large majority. Please put the chair down. | Your support is growing. Do not charge at the fence.
+35: It is your moment in the sun. Squint less. | You are about to be promoted. Thank the people who did it.
+36: The lights are off. We are keeping ours on, quietly. | Dark days ahead. Do not resign your principles.
+37: It all begins in the home. I should visit mine. | Turn to domestic policy. It means the kitchen.
+38: We disagree. Could we at least agree about the biscuits? | There are two sides. I have been on both.
+39: The road ahead is steep. We propose going round it. | There are challenges. Ask for help before the leaflet goes out.
+40: The crisis is over. Everybody may stop holding the table. | Tensions are easing. Nobody make a speech.
+41: We are making savings. We began with my speech. | You will have less, and it will do. I have seen the drawers.
+42: This is the time to invest! Build the bridge! | Growth is coming. Let some of it go downhill.
+43: Say it in public, and keep your hands in your pockets. | You will have to make a statement. Start with what you did.
+44: A very charming donor has turned up. Count the spoons. | Somebody new is at the door. Check the small print.
+45: A great turnout! What was it for? | Crowds are expected. Have a plan, and some water.
+46: Slow, steady growth. It makes a dreadful headline. | We are going up, a little at a time. I did ask for a graph.
+47: There is no money and nobody is listening. Be cheerful. | It will be tight. A statement will not help.
+48: Boundaries change. The well is still in the middle. | There are deep reserves. We did not bring enough rope.
+49: It is time for real change. Pick the day. Mean it. | A big reform is coming. Explain it first.
+50: There is enough for everybody. I have checked the pot. | Policy is cooking. Stop lifting the lid.
+51: There has been a bang. We are calm. You did not spill. | Expect a shock. Do not blame the thunder.
+52: No comment. And no thoughts, either. It is rather nice. | It is about to go quiet. Resist the microphone.
+53: A phased approach. In this case, it is really happening. | It will be delivered in stages. This is not an excuse.
+54: You are not the candidate. You are beside the candidate. Smile. | You may get in by the side door. I did.
+55: This is the peak. Look round. Do not form a committee. | We are approaching full strength. Nobody stays there.
+56: You are on a state visit. Eat what you are given. | You will be abroad. Travel light, and insult nobody.
+57: A quiet word, repeated. It is how everything really gets done. | Persuade gently. Then do it again.
+58: Everybody is laughing, and not at me. | The mood is good. Share it with the other side.
+59: The ice is breaking! Will you all please sing! | Positions are softening. Including mine.
+60: There is a cap. One biscuit. I voted for two. | A limit is needed. Set it yourself, or I shall have to.
+61: You really mean it. I had to ask what that looks like. | What you believe is beginning to show. Let it.
+62: Fix the lamp post. It is not a small thing to that street. | Not a time for big promises. Mend a kerb.
+63: Delivered! Now look after it, which wins no votes at all. | Nearly finished. Put the ribbon away for now.
+64: So close to the finish. This is where I usually fall over. | It is not the end. There will be another leaflet.

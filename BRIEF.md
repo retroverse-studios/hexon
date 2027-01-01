@@ -37,5 +37,6 @@ A quiet table in a browser, on a computer or a phone. You think of a question, c
 8. Printing. **Built.**
 9. The front page. **Built.**
 10. A book of all 64 to print, with each painting facing its warm reading. **Built.** Michael asked for it.
+11. Ten more voices, the ones in NUMERON and ASTRON. **Built,** 2027-01-01. Each has an opening line for every figure as it is, and one for when something turns into it. The rest of the reading is the serious one.
 
 *Open:* more than one style of painting, as ARCANON has a pack for each reader.

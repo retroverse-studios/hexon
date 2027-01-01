@@ -1,0 +1,64 @@
+1: You are SO powerful right now! Use it for something lovely! | Ooh, big energy coming! Make a list!
+2: You don't have to lead! You're the comfy bit everyone needs! | Soft landing ahead! Flop!
+3: It's messy because it's NEW! New things are messy! | Fresh start! Half the bits are missing! It's fine!
+4: You don't know yet! That's allowed! Ask ONE time and listen! | You're about to be a beginner! Cute notebook time!
+5: It's a waiting bit! Snacks! | A queue's coming! Charge your phone!
+6: You might be right, babe! But is it worth the group chat? | Ooh, a row's brewing! Get a sensible friend!
+7: You need a TEAM! And one calm person with a clipboard! | Big job! All hands! Matching T-shirts!
+8: Everyone's getting together! Go NOW! Don't be the late one! | People are coming closer! Hug them!
+9: So many clouds and no rain! Do one tiny useful thing! | A little thing's about to slow you down! It's good for you!
+10: That is a TIGER! You are on its TAIL! Say sorry! | Tiger coming! Tiptoes! Manners!
+11: It's all so nice right now! Nobody move! | It's getting lovely! Aww!
+12: Nothing's getting through! It's not you! It's shut! | It might go quiet! Keep being gorgeous in there!
+13: These are your PEOPLE! Out in the open! Picnic! | You'll need your friends! Just ask them! They love it!
+14: You have so MUCH! It's all so sparkly! | More's coming! Who are we sharing with?
+15: You did that?! And you didn't even SAY! | Less posting! More doing! Mysterious!
+16: I'm dancing! Why am I dancing! You're dancing! | The mood's going UP! Start something!
+17: Follow the GOOD one! Not the loud one! | Somebody else is driving! Pick the playlist!
+18: Something in the fridge has a beard! We have to talk about it! | Clean up time! Gloves! Plan it first!
+19: Something good's coming up the path! Hair check! | It's SO close! Act normal! I can't!
+20: Just look for a minute! No touching! Just looking! | Climb up high! Look at it all! Breathe!
+21: There's something in your teeth and we ALL know! Bite it! | Uh oh, a knot! Snip it! Cleanly!
+22: So pretty! Love the glitter! And underneath? | You're getting a makeover! You were cute before!
+23: It's falling apart! Let it! Stay in with a blanket! | It's coming to bits! Don't glue it!
+24: The worst bit's over! The light's coming BACK! | It's coming round again! No rush!
+25: Just be you! No act! You're so bad at acting! | Drop the pretending! Phew! So comfy!
+26: You've saved up SO much! I'm so proud! | You're charging up! Don't unplug at four percent!
+27: Have you eaten? And are you being NICE? Both are mouth things! | Who feeds you, bestie? And who do you feed?
+28: That shelf is BENDING! Move! Move the candle! | It's getting heavy! Know where the door is!
+29: It's deep! And then more deep! Keep swimming! | Deep bit coming! You can float! You can!
+30: You're so BRIGHT! Who's topping you up? | More light! Look after it! Like a pet cow!
+31: You LIKE it! You've gone pink! | Something's going to tug at you! Leave space!
+32: It lasts because you both keep showing up! I'm crying! | This could be a forever one! Even the boring Tuesdays!
+33: You can leave! Coat! Bag! Bye! | It'll be time to go soon! Early's so classy!
+34: So strong! Put the sofa down though! | You're getting stronger! Mind the vases!
+35: It's SO sunny and you're right in it! Selfie! | Your turn to shine! Tag everyone who helped!
+36: It's dark out! Keep your little light on! Inside! | It's going dim! Cosy mode! Don't blow yourself out!
+37: Home! Where they say it straight and there's pasta! | Go home! Warm up! Be nice to whoever's cooking!
+38: You don't agree! You still love each other! Start small! | Two sides! Maybe you're BOTH right! Annoying!
+39: It's so steep! Go round! Bring a friend! | Hard bit coming! Going round is allowed!
+40: It's OVER! Shoulders down! Lower! | It's coming loose! Don't fiddle!
+41: Less stuff! More you! | You're going to need so much less! Tiny bag!
+42: It's all growing! Do the big thing! Do it NOW! | More's coming! Give some away! Feels amazing!
+43: Say it out loud! Nicely! No throwing things! | You're going to have to say it! Say your bit first!
+44: Ooh, they're charming! Where's your purse? | Someone new! Cute! Look twice!
+45: Everyone's HERE! Who's bringing what? | A crowd! Have a plan! And a meeting spot!
+46: You're growing! Teeny bit every day! Look at you! | Up you go! Slow counts! It SO counts!
+47: You're all out of everything! I'm coming over! Don't talk! | It might get tight! Deep breath! Chin up!
+48: You've got good stuff deep down! Get a bucket! | There's something lovely down there! Long rope!
+49: New skin! New you! Pick the right day! | Big change coming! Plan the outfit!
+50: Something smells AMAZING! Everyone sit! | It's cooking! Don't keep lifting the lid!
+51: BANG! Oh my god! You didn't even spill! | Something loud's coming! Hold your drink!
+52: Shhh. We're being still. I'm so bad at this. | It's going quiet! Let it! I'll whisper!
+53: Little steps! Little steps! You're doing it! | It comes bit by bit! Like lashes!
+54: You're not the main one here! Best outfit though! | You might come in round the side! Still in!
+55: This is the BEST bit! Look up! Look at it! | It's nearly perfect! Take the picture!
+56: You're a guest! Be so polite! Bring flowers! | A trip! Pack less! No, less than that!
+57: Say it softly! Then softly again! It works! | Be gentle! Loads of times!
+58: Two besties and a giggle! That's all you need! | It's getting happier! Ring someone!
+59: The ice is melting! Group singing! Louder! | It's going all soft! Good! So are you!
+60: One more episode! And THEN bed! | You need a limit! Pick a kind one!
+61: You mean it SO much! Even pigs can tell! | Your real feelings are coming out! Aww!
+62: Small things today! Tiny! Adorable! | No big plans! Tidy one drawer!
+63: You DID it! Now don't leave it out in the rain! | Nearly done! That's when people drop it!
+64: You're SO nearly there! Mind the last step! | It's not the end! It's a cliffhanger!

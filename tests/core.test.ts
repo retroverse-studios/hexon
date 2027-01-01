@@ -5,6 +5,7 @@ import { link, read, unlink } from '../src/core/reading';
 import words from '../src/core/words.json';
 import { loadLegge, parse as parseLegge } from '../src/core/legge';
 import { load, opening } from '../src/core/long';
+import { mood, MOODS, parse as parseVoice, voiced, VOICES, type Voice } from '../src/core/voices';
 
 /** Every way the stalks can part, followed to the end, with how likely each is. */
 function exact(where: (n: number) => number[]) {
@@ -76,14 +77,15 @@ describe('a reading', () => {
   it('is the same as the cartridge\'s, 600 times', () => {
     for (const c of cases) {
       const back = unlink('#' + c.code)!;
-      const r = read(back.lines);
+      const r = read(back.lines), own = mood(back.voice);
+      expect(own).toBe(back.voice);
       expect(link(back.lines, back.voice)).toBe(c.code);
       const same = (ours: string, theirs: unknown) => expect(ours.toUpperCase()).toBe(theirs);
       expect(r.now.number).toBe(c.number);
       same(r.now.name, c.name);
-      same(r.now.says[back.voice].now, c.now);
-      expect(r.changing.map((i) => [i + 1, r.now.says[back.voice].lines[i]!.toUpperCase()])).toEqual(c.lines);
-      expect(r.next && [r.next.number, r.next.name.toUpperCase(), r.next.says[back.voice].next.toUpperCase()]).toEqual(c.then);
+      same(r.now.says[own].now, c.now);
+      expect(r.changing.map((i) => [i + 1, r.now.says[own].lines[i]!.toUpperCase()])).toEqual(c.lines);
+      expect(r.next && [r.next.number, r.next.name.toUpperCase(), r.next.says[own].next.toUpperCase()]).toEqual(c.then);
     }
   });
   it('refuses a link that nobody could throw', () => {
@@ -108,6 +110,28 @@ describe('the longer readings', () => {
       expect(first.length, first).toBeLessThan(110);
       expect(rest.length).toBeGreaterThan(80);
     }
+  });
+});
+
+describe('the ten voices', () => {
+  const ten = (Object.keys(VOICES) as Voice[]).filter((v) => mood(v) !== v), files = import.meta.glob<string>('../words/voices/*.txt', { query: '?raw', import: 'default', eager: true });
+  it('have two lines of their own for every figure, and no two the same', () => {
+    expect(ten).toHaveLength(10); expect(Object.keys(files)).toHaveLength(10);
+    for (const v of ten) {
+      const all = parseVoice(files[`../words/voices/${v}.txt`]!), every = all.flatMap((f) => [f.now, f.next]);
+      expect(all).toHaveLength(64); expect(new Set(every).size, v).toBe(128);
+      for (const t of every) { expect(t).toMatch(/^['A-Z].*[.!?"]$/); expect(t).not.toMatch(/[—–|]|\s\s/); expect(t.length, t).toBeLessThan(100); }
+    }
+  });
+  it('open with it, and go on in the serious words', async () => {
+    const serious = await load('serious');
+    for (const v of ten) (await load(v)).forEach((f, i) => { const [first, rest] = opening(f.now); expect(first.length).toBeGreaterThan(9); expect(first).not.toMatch(/["']/); expect(rest).toBe(serious[i]!.now); expect(opening(f.next)[1]).toBe(serious[i]!.next); expect(f.lines).toEqual(serious[i]!.lines); });
+  });
+  it('have links of their own, and the cartridge’s are as they were', () => {
+    MOODS.forEach((m, i) => expect(link([7, 7, 7, 7, 7, 9], m)).toBe(`777779${i + 1}`));
+    for (const v of ten) { const t = link([6, 7, 8, 9, 7, 8], v); expect(t).toBe(`6789783-${v}`); expect(unlink('#' + t)).toEqual({ lines: [6, 7, 8, 9, 7, 8], voice: v }); }
+    for (const bad of ['6789783-', '6789783-warm', '6789781-pirate', '6789783-toString', '6789783-nobody']) expect(unlink(bad), bad).toBeNull();
+    for (const v of ['', 'toString', null, 3]) expect(voiced(v)).toBe(false);
   });
 });
 

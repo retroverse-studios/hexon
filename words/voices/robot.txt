@@ -1,0 +1,64 @@
+1: Power: full. Purpose: blank. Please complete the second field. | Power is rising. Please prepare a use for it.
+2: You are not the leader. You are the floor. All units require floor. | Surface ahead: soft. You may fall on it.
+3: Startup in progress. Several errors. This is what startup is. | New task. Parts supplied: most.
+4: You do not know. Good. Ask once. I also answer only once. | You will be a beginner. Your memory has room.
+5: Status: waiting. Waiting is not a fault. Eat during it. | A wait is scheduled. I enjoy waits. I do not know when they end.
+6: You may be correct. Correct units are often alone in the cupboard. | Conflict expected. Obtain one fair human.
+7: Humans required: many. Plans required: one. Do not reverse this. | Large task. Count your humans first.
+8: Humans are grouping. Late units stand in the corridor. | Distance between humans is falling. This is called a party.
+9: Clouds: all. Rain: none. Perform one small task. | One small peg is holding one large thing. Do not admire it by pulling.
+10: You are standing on a tiger. I have checked. It is not a rug. | Tiger ahead. Load: manners.
+11: All units are cooperating. I have taken a picture. | Conflict is falling. Do not press anything.
+12: No signal. I have checked you. You are not the broken part. | Connection will be lost for a time. Keep your settings.
+13: Good humans, outdoors, visible. This is the correct storage. | You will need other humans. Ask them aloud, in the light.
+14: You have many objects. They are all lit by one sun. So are other people's. | More objects incoming. Please share, or buy a second house.
+15: You completed the task and displayed no message. I noticed. I notice everything. | Output will rise. Volume will fall.
+16: Foot movement detected. Cause: music. Shall I also? I also shall. | Mood is rising. Begin task during rise.
+17: Follow the unit that is right. Volume is not evidence. | Another unit will lead. Inspect its wheels.
+18: Jar contents have changed state. Somebody must open the jar. It is you. | Repair is due. Inspect before. Inspect after. Three days each.
+19: A good object is approaching. Speed: pleasant. | It is nearly within reach. Extend one arm.
+20: Look. Do not touch. This is my whole life, and it is very good. | Increase your altitude. Then look.
+21: Obstacle located between teeth. Close teeth. | Knot forming. One cut. Not several.
+22: The case is beautiful. I am more interested in the inside. I am an inside. | New paint is being applied. Function: unchanged.
+23: Structure is failing. Your arms are not a structure. | It will come apart. Do not hold the parts. Stay indoors.
+24: Minimum light has passed. I marked it on the wall. | It returns in seven. It always returns in seven.
+25: No hidden processes found. I am impressed. I have four. | Pretending will stop. This will free much memory.
+26: Large charge, safely stored. You may keep the lid on. | Charging. Do not unplug before full.
+27: One opening is used for both food and words. This is a design risk. | Query: who feeds you? Second query: whom do you feed?
+28: Beam load: too high. Beam opinion: also too high. Leave. | Load is rising. I have marked the exit in green.
+29: Depth: deep. Next depth: deep. Recommended action: continue. | Deep water. Water never asks if it should go on.
+30: Light output: excellent. Fuel: unattended. | Light is rising. Instruction in old book: keep a cow. I have looked for a cow.
+31: Attraction confirmed by ear colour. | A pull will occur. Keep some storage empty.
+32: It lasts because it moves. I stopped once. They thought I was finished. | This may run for a long time. Most of it will be ordinary. Ordinary is good.
+33: Exit now. Exit is a function, not a failure. | An exit will open. It is best used early.
+34: Strength exceeds requirement. Put down the human. | Strength is rising. Clear the area of cups.
+35: Sunlight has found you. You are now very visible. Wave. | You will be lit. List all who helped. I am number four.
+36: External light: off. Internal light: on. Keep it so. | It will get dark. Enter low power mode. Do not switch off.
+37: Home found. It contains soup, and humans who say what they mean. | Return to base. Base is warm.
+38: Two units disagree. Common ground: both are in the kitchen. Begin there. | There will be two answers. Both pass the test. This upsets me.
+39: Route is steep and wet. Alternative route: round. | Difficulty rising. Press the button marked help. It is a friend.
+40: Pressure released. Lower your shoulders. Lower. There. | Knot is loosening. Human assistance not required.
+41: Items removed. Function unchanged. Interesting. | Quantity will fall. Quality will remain in place.
+42: All values are rising. Attempt the large task today. | More is coming. Pass some to units with less.
+43: Say it aloud. Keep fists in storage. | Statement required. Report your own errors first. I will wait.
+44: A charming unit has connected without a password. | Unknown visitor. Scan it. Scan it again.
+45: All humans are in one room. Purpose of room: please specify. | Crowd forming. I have put out one bucket, in case.
+46: Growth today: small. Growth yesterday: small. Total: tall. | Direction: up. Speed: slow. Status: correct.
+47: Supplies: zero. Words do not refill it. A small smile costs nothing. | Space will be limited. Say less. Words take up room.
+48: The town was moved. The well was not in the list. It is still there. | Good water found. Depth exceeds rope. Obtain rope.
+49: Old casing removed. New casing fits. Do it on the day you said. | A major update is coming. Inform the users first.
+50: Food: enough for all. I do not eat. I like to see it. | Cooking in progress. Lifting the lid resets the clock.
+51: BANG. Cup status: full. Human status: also full. Well done. | A loud noise will occur. It is only a noise. I have said so in advance.
+52: Movement: none. Thoughts: none. This is my best setting. | Sound level falling. Do not fill it.
+53: Step. Step. Step. I cannot use stairs, and I still admire this. | It will arrive in parts. Do not open them early.
+54: You are not unit one. You are unit two. Unit two also gets cake. | Entry will be by side door. It opens to the same room.
+55: Value is at maximum. Look at it. Sadness about later may be loaded later. | Almost full. Full lasts a short time. Have your eyes open.
+56: You are a guest. Return all towels to their original state. | You will travel. Pack one of each. Pack politeness. It is light.
+57: Apply small force. Repeat. The wind told me this, many times. | Gentle input required. Number of times: many.
+58: Two humans are laughing. I do not have the joke. I have the warmth. | Happiness rising. Connect to one friend.
+59: Ice has broken. All units sing. I know one note. | Solid is becoming liquid. Please lift your feet.
+60: Maximum biscuits: one. This protects the biscuits. | A limit is needed. Choose a number you can live with.
+61: Sincerity confirmed. Tested on pigs. The pigs passed you. | Your true value is now displayed on your face.
+62: Task size: small. Perform at full quality. | Large plans are not available. Sort the screws.
+63: Complete. Do not celebrate near the edge. | Ninety-nine percent. This is the slippery part.
+64: Distance to shore: one tail. Keep tail up. | End of program not found. Continuing.

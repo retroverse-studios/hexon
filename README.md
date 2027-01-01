@@ -8,7 +8,7 @@ It grew out of [HEXON for the Atari 2600](https://hexon-2600.retroverse.studio/)
 
 **[Sit down at the table](https://hexon.retroverse.studio/)**
 
-**Status, 2026-12-27:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Every figure and every changing line has a longer reading, in warm, funny or serious words. James Legge's translation of 1882 opens under each one. You can keep a reading in your browser, with your question and a note. [All 64 figures](https://hexon.retroverse.studio/#figures) can be browsed, with their two halves and their names in Chinese. There is [a book of all 64](https://hexon.retroverse.studio/hexon-book.pdf) to print, with each painting facing its words. A reading prints on one sheet of paper, with both landscapes, your question and your note. On the front page there are six lines to press, and the landscape changes with each one.
+**Status, 2027-01-01:** the table is up. You can throw coins, part the stalks or enter your own throws, and read any of the 64 figures, each with a landscape in the look of ink and wash. Every figure and every changing line has a longer reading, in warm, funny or serious words. Ten more voices can tell it, from a pirate captain to a late-night DJ: each opens with a line of its own, and goes on in the serious words. James Legge's translation of 1882 opens under each one. You can keep a reading in your browser, with your question and a note. [All 64 figures](https://hexon.retroverse.studio/#figures) can be browsed, with their two halves and their names in Chinese. There is [a book of all 64](https://hexon.retroverse.studio/hexon-book.pdf) to print, with each painting facing its words. A reading prints on one sheet of paper, with both landscapes, your question and your note. On the front page there are six lines to press, and the landscape changes with each one.
 
 ![The 64 landscapes, in the look of ink and wash with one red](art/ink.jpg)
 
@@ -38,13 +38,14 @@ pnpm install
 pnpm dev        # then open the address it prints
 pnpm test
 pnpm build
+node tests/look.mjs OUT   # after a build: plays it in Chrome, and leaves pictures in the folder OUT
 ```
 
 `src/core/` holds the rules, with nothing of the screen in them, `words/` holds the readings, and `src/ui/` is the table. `tools/words.py` brings the words over from the cartridge's own files, if `hexon-2600` is in the folder beside this one. `tools/paint.py` holds what each landscape shows, `art/picked.json` says which painting was chosen, and `tools/pack.py` trims them for the page. `tools/book.py` makes the book, and needs Chrome, Pillow and pypdf. The three looks on trial are in [`art/trials/`](art/trials/looks.jpg).
 
 ## Where the words come from
 
-The readings are our own and they are not a translation. The long ones are in [`words/`](words/), one file for each voice, and the short ones are the cartridge's. The serious ones were compared with James Legge's English translation, *The Yî King*, volume 16 of *The Sacred Books of the East*, Oxford, 1882. It is out of copyright, and you can [read it at the Internet Archive](https://archive.org/details/iching00jame).
+The readings are our own and they are not a translation. The long ones are in [`words/`](words/), one file for each voice, and the short ones are the cartridge's. The ten other voices are in [`words/voices/`](words/voices/), two lines for each figure. The serious ones were compared with James Legge's English translation, *The Yî King*, volume 16 of *The Sacred Books of the East*, Oxford, 1882. It is out of copyright, and you can [read it at the Internet Archive](https://archive.org/details/iching00jame).
 
 His words for the 64 figures and their lines are in [`words/legge.txt`](words/legge.txt), without his notes. The Archive's scan has mistakes in it, so the text was cleaned up and compared with the scan word by word, and the places in doubt were settled from pictures of the pages. His alphabet had some special letters. Here his old-style *3* is a Z, and his italics are plain.
 

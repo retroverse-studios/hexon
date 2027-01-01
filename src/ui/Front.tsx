@@ -91,7 +91,7 @@ export function Front({ question, ask, choose, list, shelf }: {
           <p>The I Ching (say “ee ching”) is the Book of Changes. It is Chinese, and its oldest part was put together somewhere between 3,000 and 2,300 years ago. People still use it.</p>
           <p>It says more about the shape of the moment you are in than about what will happen on Tuesday. Anything pushed as far as it goes tips over into its opposite, the way the days start to get shorter after the longest one. That is why lines change.</p>
           <p>Around 1700 Joachim Bouvet, a French priest in China, sent a chart of all 64 figures to Gottfried Leibniz, who had been working out how to count with only 0 and 1. Leibniz saw his own numbers in it. Computers count that way now, and a figure is six of their bits.</p>
-          <p>The words here are our own, in three voices. James Legge’s translation of 1882 opens under every figure, so you can see what the book itself says.</p>
+          <p>The words here are our own, and you can choose who tells them, from a pirate captain to somebody serious. James Legge’s translation of 1882 opens under every figure, so you can see what the book itself says.</p>
         </div>
       </section>
 

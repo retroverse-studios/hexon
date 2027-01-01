@@ -1,4 +1,4 @@
-import type { Voice } from './reading';
+import { mood, parse as own, type Mood, type Voice } from './voices';
 
 /** The longer readings, written for this page. The cartridge's short ones are in words.json. */
 export type Long = { now: string; next: string; lines: string[] };
@@ -17,15 +17,22 @@ export function parse(text: string): Long[] {
   });
 }
 
-/** The first sentence, which is set large, and the rest. */
+/** What is set large, and the rest. For the ten voices it is the line of their own. Otherwise it is the first sentence. */
 export function opening(text: string): [string, string] {
+  const end = text.indexOf('\n'); if (end > 0) return [text.slice(0, end), text.slice(end + 1)];
   const m = /^.*?[.!?]”?(?=\s|$)/.exec(text);
   return m ? [m[0], text.slice(m[0].length).trim()] : [text, ''];
 }
 
-const files: Record<Voice, () => Promise<{ default: string }>> = {
+const files: Record<Mood, () => Promise<{ default: string }>> = {
   warm: () => import('../../words/warm.txt?raw'),
   funny: () => import('../../words/funny.txt?raw'),
   serious: () => import('../../words/serious.txt?raw'),
 };
-export const load = (voice: Voice) => files[voice]().then((f) => parse(f.default));
+const tellers = import.meta.glob<string>('../../words/voices/*.txt', { query: '?raw', import: 'default' });
+export async function load(voice: Voice): Promise<Long[]> {
+  const base = mood(voice), long = files[base]().then((f) => parse(f.default));
+  if (base === voice) return long;
+  const [all, said] = await Promise.all([long, tellers[`../../words/voices/${voice}.txt`]!().then(own)]);
+  return all.map((f, i) => ({ ...f, now: `${quotes(said[i]!.now)}\n${f.now}`, next: `${quotes(said[i]!.next)}\n${f.next}` }));
+}

@@ -1,5 +1,6 @@
 import type { Line } from '../core/ask';
-import { read, type Figure, type Voice } from '../core/reading';
+import { read, type Figure } from '../core/reading';
+import { VOICES, type Voice } from '../core/voices';
 import { Bars } from './Bars';
 import { useLong } from './useLong';
 
@@ -18,7 +19,7 @@ export function Paper({ lines, voice, asked, note, when }: { lines: Line[]; voic
   return (
     <section className="paper" aria-hidden="true">
       <h1>{asked.trim() || 'A reading'}</h1>
-      <p>HEXON, {when}</p>
+      <p>HEXON, {when}. {VOICES[voice].by}</p>
       <div className={next ? 'two' : 'alone'}>
         {figure('How things are', now, said?.(now).now, false)}
         {next && figure('What it is turning into', next, said?.(next).next, true)}

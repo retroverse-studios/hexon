@@ -1,0 +1,64 @@
+1: You have the capacity. I should like to see a proposal. | Considerable power is on its way. Kindly define its purpose.
+2: You are the ground. All the rest of us are standing on you. | Conditions soften. Allow yourself to be supported.
+3: Every beginning is a muddle. The literature is unanimous. | A new project, and the usual shortage of chairs.
+4: You do not know. Ask once, and write the answer down. | You will shortly be a first year again. I am envious.
+5: The river is in flood. Have lunch. It is a recognised method. | A delay is scheduled. Bring a book you have been avoiding.
+6: You may be correct. Do consider stopping there. | A dispute approaches. Appoint an external examiner.
+7: This wants a team, and a chair who does not shout. | A large undertaking. Recruit before you announce.
+8: People are forming a group. Late applications are not considered. | A convergence. I advise attending from the start.
+9: Dense cloud, no rainfall. Do some marking. | A minor constraint will hold a major force. It is rather elegant.
+10: You are standing on a tiger. Courtesy is now a research method. | A tiger is expected. Revise your manners.
+11: Conditions are excellent. Somebody should write this down. | Matters are improving. Please do not adjust anything.
+12: Nothing is getting through. I have tried the other door. | Communications will fail for a time. Keep your own notes.
+13: A society of equals, meeting outdoors. How sensible. | You will require colleagues. Invite them openly.
+14: You have a great deal. Have you considered a catalogue? | Further acquisitions are coming. Plan the loans desk.
+15: Your achievement was in a footnote. I read footnotes. | Shorter introductions, and better results.
+16: Morale is high. I heard humming in the corridor. | Enthusiasm is rising. Begin something while it lasts.
+17: Follow whoever is right. It is seldom whoever is loudest. | Another will lead. Examine their references.
+18: Something in the specimen jar has developed opinions. | Repairs are due. Study the cause before, and the effect after.
+19: Something good approaches. It appears to be peer reviewed. | It comes nearer. I should tidy the desk.
+20: Observe. Do not touch the exhibit. | A period of observation is indicated. There is a tower.
+21: There is an obstruction. The correct procedure is to bite. | A knot is forming. Cut once, and cleanly.
+22: The binding is beautiful. I have not yet opened it. | It is being handsomely reissued. The text is unchanged.
+23: The building is failing. Do not attempt to hold it up. | It is coming apart. Note how, and keep clear.
+24: The minimum has been passed. The light is increasing. | It returns. Cycles generally do.
+25: No scheme, no subtext. I find it quite refreshing. | The pretence may be dropped. We had all noticed.
+26: Great reserves, properly stored. Exemplary. | You are accumulating. Spend it when the shelf is full.
+27: Consider what enters the mouth, and what leaves it. Discuss. | A question approaches: who feeds whom?
+28: The beam is beyond its rated load. Class dismissed. | The load increases. Locate the exits.
+29: Deep water, followed by deep water. Continue as water would. | Depth ahead. Swimming is taught by immersion.
+30: A brilliant light. Kindly cite your source of fuel. | It grows brighter. Tend it, as the book says, like a cow.
+31: There is a mutual attraction. Your ears are the evidence. | You will feel a pull. Leave room for data.
+32: It endures because it moves. Note the sun. | This may prove permanent. Permanence is mostly Wednesdays.
+33: A well-timed withdrawal. Nobody was ever sorry to end early. | There will be a moment to leave. It is before the questions.
+34: Great force. Please do not demonstrate it on the furniture. | Your strength increases. So does the need for care.
+35: The sun is up, and your work is visible. | You will be noticed. Acknowledge your co-authors.
+36: The lights are out. Continue your work quietly. | Dimmer conditions ahead. Protect the lamp.
+37: A household is a small institution with better food. | Attend to the home department. Everything else reports to it.
+38: You disagree. Begin with the smallest point in common. | Two positions. I see merit in both, which is tiresome.
+39: The direct route is steep and wet. There is an indirect route. | Difficult terrain. Consult a guide.
+40: The pressure has dropped. You may put the umbrella down. | The problem is resolving itself. Do not assist.
+41: Cut it by a third. It was always two thirds of a good essay. | A reduction is coming. The best part survives.
+42: Funding has been approved. Do the ambitious one. | Growth is expected. Share it with the junior staff.
+43: State your findings in public, without raising your voice. | You will be asked to speak. Declare your own errors first.
+44: A delightful visitor with no appointment. Check the silver. | Something unplanned arrives. Verify it twice.
+45: A full assembly. To what end? Do have an agenda. | A gathering forms. Plan for the one who asks long questions.
+46: Growth by small increments. My favourite kind. | The trend is upward. The slope is modest. So was mine.
+47: Your resources are exhausted. Keep your remarks brief. | Constraint ahead. Explanation will not widen it.
+48: The town relocated. The well did not. Consult the well. | There is something good at depth. Bring adequate rope.
+49: A revised edition is required. Publish on the right day. | A major revision approaches. Convince the readers first.
+50: The experiment is a stew, and it is going very well. | Something is in preparation. Maintain an even flame.
+51: A loud report. You did not spill your tea. Full marks. | Expect a shock. It will be educational.
+52: Sit still. This is the whole of the exercise. | Quiet is approaching. It needs no introduction.
+53: Gradual progress, as of a tree. There is no faster tree. | It proceeds by stages. Do not skip the preliminaries.
+54: You are the second author. Do not rearrange the title page. | You may be admitted by the side entrance. The lecture is the same.
+55: This is the maximum. Observe it. Do not grieve in advance. | It approaches fullness. Fullness is not a steady state.
+56: You are a visiting scholar. Rinse your cup. | Fieldwork. Take little, and offend nobody.
+57: Repeat it softly. Repetition is the basis of my career. | A gentle influence, applied often. The results are good.
+58: Two scholars laughing. It is how most ideas begin. | Spirits improve. Discuss it with a friend.
+59: The ice is dispersing. I am told that one sings. | What was rigid is becoming fluid. Revise your diagram.
+60: A word limit improves everybody. | You will need a boundary. Set it yourself, and generously.
+61: Your sincerity has been confirmed by pigs. They are strict. | What you truly think is becoming legible.
+62: Attend to the minor details. Today they are the subject. | Not a season for grand theory. Sharpen the pencils.
+63: Completed. Now begins maintenance, which nobody funds. | Nearly complete. Errors cluster at the end.
+64: One sentence from the end. Mind the full stop. | It concludes by continuing. I find that very satisfactory.

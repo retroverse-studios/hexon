@@ -1,0 +1,64 @@
+1: You've got all the volume in the world tonight. What'll you play? | There's a big sound on its way. Have a song ready.
+2: You don't have to be the tune. Be the floor we're dancing on. | It goes soft from here. Lie back on it.
+3: First note's a bit flat. It's a first note. Play the second. | New record. You'll drop it once. Everybody does.
+4: You don't know this one yet. Ask me once, and then just listen. | You'll be hearing it all for the first time. I envy you that.
+5: The river's up. Nowhere to go. Here's a long one, and a sandwich. | There's a wait coming. I'll put on something slow.
+6: You could be right, friend. Right's a lonely station at 3 a.m. | There's some static coming between you. Find a fair pair of ears.
+7: This one needs the whole band, and somebody steady counting in. | It's going to be a big number. Call the brass section.
+8: They're all drifting in. Come on, before the song starts. | Lights coming on, one by one, all tuned to the same place.
+9: Clouds all across the dial, and no rain. Play a little one. | One small hand on the fader. It's enough.
+10: That's a tiger you're standing on. Whisper. "Excuse me, tiger." | There's a tiger out in the dark. Keep it smooth.
+11: Hear that? Nothing's wrong. Just for now, nothing's wrong. | It's easing into something sweet. Don't touch the dial.
+12: I'm getting nothing but hiss. It isn't your radio. | The signal's going to fade. Keep humming it to yourself.
+13: Good people, open windows, same song. That's a night. | You'll want company for the next one. Just ask.
+14: Your shelves are full, and the lamp's on. Look at it all. | More's coming in the post. Play some for the neighbours.
+15: You wrote that? And you never told anybody? Lovely. | Less talk from here. More music.
+16: That's thunder, and somehow it's got a beat. Up you get. | It's lifting. Feel that? Start something.
+17: Follow the one in tune. Not the one turned up. | Somebody else picks the next record. Pick who picks.
+18: There's a tape in the back gone mouldy. We both know which one. | There's some mending to do. Listen to it all the way through first.
+19: Footsteps on the gravel, and they sound like good ones. | It's getting nearer. Turn the porch light on.
+20: Don't do a thing. Just look at that sky. | Go up on the roof a while. I'll keep playing.
+21: There's a bit in the middle that won't go through. Bite. | It's getting tangled. One clean cut, and we splice it.
+22: Beautiful sleeve. Now let's hear the record. | They're putting lights round it. Same old song underneath.
+23: It's all coming down, slow as snow. Don't catch it. Listen. | It's coming apart. Stay in with me tonight.
+24: That was the longest night, and you're still here. Here comes the grey. | It's coming round again, like a chorus does.
+25: No act. Just your voice, and the room. That's the one. | The make-up's coming off. You sound better already.
+26: All that sound, held in. I can hear you not playing it. | You're filling up. Wait for it. Wait for the drop.
+27: What are you feeding yourself tonight? What are you saying? | Somebody out there's hungry. Might be you.
+28: That ceiling's humming, and it isn't the bass. Step outside. | It's getting heavy. Keep a shoe by the door.
+29: Deep, and then deeper. Keep that slow stroke going. | It's deep water next. Water never skips a beat.
+30: You're glowing, friend. Who keeps your fire going? | It's getting light. Mind it gently, like a warm cow in a dark barn.
+31: You're humming their song. Did you notice? | You're going to feel a tug. Leave one line open.
+32: It's been playing for years, and it's never the same twice. | This could be your song. Even on a wet Monday.
+33: Slip out on the fade. Nobody minds. | It'll be time to go. Go while it still sounds good.
+34: That's a lot of power for a small studio. Ease it down. | You're getting louder. Mind the glasses.
+35: Here comes the sun, and would you look who it's shining on. | You're about to get some airplay. Thank the band.
+36: Lights out across the whole valley. I can still see yours. | It's going dark for a spell. Cup your hands round it.
+37: There's a kitchen with the radio on. That's where we're all trying to get. | Turn for home, night owl. It's warm in there.
+38: You're in two different keys. Find one note you can both hold. | There'll be two melodies. Maybe they go together.
+39: Steep road, and rain on the glass. Take the long way, and bring a friend. | It gets rough ahead. Call in if you need to.
+40: And there it goes. Hear the rain stop? Let your shoulders go. | It's coming loose, all by itself. Let it ring.
+41: Take out the strings. Take out the horns. There it is. | There'll be less. You'll hear it better.
+42: Everything's rising. This is the night for the big one. | There's more coming. Turn the speaker to the street.
+43: Say it into the microphone. Soft. They'll hear. | You'll have to say it on air. Your own part first.
+44: A velvet voice on line two. Keep hold of your keys. | Somebody's going to ring. Listen twice.
+45: The whole city's tuned in. What shall we tell them? | They're gathering. Know where the door is, just in case.
+46: It's growing, real quiet. You'd have to lie on the grass to hear it. | Up a little. Then a little. That's a melody.
+47: The needle's on empty. Don't talk. Hum. | It gets narrow. Words won't help. A tune might.
+48: They moved the whole town, and the well's still singing. | There's sweet water under this. Let out more rope.
+49: Old skin on the floor, moonlight on the new one. Good night for it. | There's a change coming. Wait for the right night.
+50: Something's on the stove, and there's a bowl for you. | It's simmering. Leave the lid. Hear it bubble.
+51: Whoa. And not one drop spilled. Listen to you laughing. | There's thunder on the way. Hold your cup, and smile.
+52: This next one's four minutes of nothing. It's my favourite. | It's going quiet. Don't reach for the dial.
+53: Brush on the snare. Nice and slow. That's all it takes. | It'll come in its own time. Trees do.
+54: You're singing backing tonight. Some of us only listen for the backing. | You may be coming in by the stage door. That's where the band goes.
+55: This is the high note. Don't think about the next one. | It's nearly at the top. Close your eyes for it.
+56: You're just passing through, friend. Leave it how you found it. | There's a road in this. One small bag, and good manners.
+57: Soft, and again. That's how a song gets in your head. | Turn it down, and play it often.
+58: Two people laughing in the dark. Best sound on the radio. | It's getting brighter in here. Call somebody.
+59: The ice is going out. Everybody sing. Even you, trucker. | It's melting. Feel your feet again?
+60: One more song. And then I'm putting us both to bed. | You'll need a last track. Choose a kind one.
+61: You mean every word. Somewhere out there, a pig just sat up. | What's in you is coming through. Good clean signal.
+62: Just a small song tonight. Two chords. Played well. | Nothing grand for a while. Wind the cables.
+63: That's the last note, and it was perfect. Now don't bump the table. | Nearly there. Easy on the ending.
+64: One bar to go. Don't lift the needle yet. | It doesn't end. It just goes round to the start of side one.
