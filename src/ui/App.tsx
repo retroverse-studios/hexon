@@ -118,7 +118,7 @@ export function App() {
           )}
       </main>
       <footer>
-        <p>It is for fun. The coins and the stalks are fair, and there is no scientific evidence that they tell you anything. Nothing here predicts anything.</p>
+        <p>It is for fun. The coins and the stalks are fair, and there is no scientific evidence that they tell you anything. Nothing here predicts anything. Mistakes may remain. If you find one, please <a href="https://github.com/retroverse-studios/hexon/issues">tell us</a>.</p>
         <p>The I Ching is a very old Chinese book, and people still use it. The words here are our own. The serious ones were checked against James Legge’s translation of 1882, line by line, and his own words open under each reading. <a href={CODE + '#earlier-work'}>Other people’s programs came first</a>.</p>
         <p>HEXON is made by <a href="https://2600.retroverse.studio/">RetroVerse Studios</a> with the help of generative AI models, the paintings included. <a href={CODE + '/blob/main/AI-USE.md'}>How AI was used</a>.</p>
       </footer>
